@@ -1,0 +1,56 @@
+==============================================================
+ UNO-Where initial performance benchmarks
+ Java 21.0.13.1 (OpenJDK 64-Bit Server VM)
+ Linux 6.18.44-fc-v1362 amd64, 2 logical processors, max heap 1536 MB
+ 5 warm-up runs and 20 timed trials per configuration; 1 s JIT warm-up before B1 and B5
+==============================================================
+
+ B1 Dijkstra's algorithm with the indexed binary min-heap
+ graph                                        V       E  median ms   mean ms    min ms    max ms ns per (V+E)log2V
+ UNO-R campus (930 routes, per route)        31      32     0.0050    0.0054    0.0047    0.0100        16.05
+ grid 20 x 20 (corner to corner)            400     760     0.1193    0.1512    0.1069    0.7052        11.90
+ grid 40 x 40 (corner to corner)           1600    3120     0.2417    0.2531    0.2212    0.3169         4.81
+ grid 80 x 80 (corner to corner)           6400   12640     1.0979    1.0882    0.9169    1.3091         4.56
+ grid 160 x 160 (corner to corner)        25600   50880     5.6888    5.8092    4.7826    7.5908         5.08
+
+ B2 Trie insertion and prefix search
+ input                                     keys         build median ms build mean ms ns per key query median us query mean us
+ balanced                                  1000              1.194     1.498    1193.7     2.591        2.793
+ balanced                                 10000             13.583    14.636    1358.3     1.121        2.156
+ balanced                                100000            256.063   260.300    2560.6     5.224       11.990
+ skewed                                    1000              0.723     0.737     723.3     0.810        0.818
+ skewed                                   10000             10.651    14.603    1065.1     7.478        7.217
+ skewed                                  100000            253.985   251.629    2539.8    55.902       63.452
+
+ B3 Hash-map look-up, 100000 building-code keys, 100000 look-ups per trial
+ load factor                            buckets keys/bucket  median ms   mean ms    min ms    max ms ns per look-up
+ 0.25                                    524288    0.19      1.839     1.854     1.628     2.647        18.39
+ 0.5                                     262144    0.38      1.729     1.756     1.653     1.950        17.29
+ 0.75                                    262144    0.38      1.734     1.748     1.651     2.098        17.34
+ 1.0                                     131072    0.76      2.195     2.232     2.138     2.523        21.95
+ 2.0                                      65536    1.53      3.213     3.368     3.130     4.253        32.13
+ 4.0                                      32768    3.05      4.969     4.983     4.912     5.208        49.69
+
+ B4 Recursive Merge Sort of random integers
+ n                                        depth          median ms   mean ms    min ms    max ms ns per n log2 n
+ 1,000                                       10              0.334     0.345     0.312     0.395        33.52
+ 10,000                                      14              1.568     1.566     1.485     1.663        11.80
+ 100,000                                     17             25.490    30.316    19.854   132.732        15.35
+ 1,000,000                                   20            459.796   478.634   439.664   601.958        23.07
+
+ B5 Multi-criteria Dijkstra under the four route preferences
+ graph / preference                           V       E  median ms   mean ms    min ms    max ms ns per (V+E)log2V
+ campus, Shortest (per route)                31      32     0.0009    0.0013    0.0007    0.0035         2.76
+ campus, Stair-free (per route)              31      32     0.0010    0.0012    0.0004    0.0048         3.09
+ campus, Covered walkway (per route)         31      32     0.0010    0.0015    0.0009    0.0048         3.16
+ campus, Stair-free, covered (per route)      31      32     0.0009    0.0017    0.0006    0.0083         3.01
+ grid 40 x 40, Shortest                    1600    3120     0.0791    0.0923    0.0731    0.1483         1.57
+ grid 40 x 40, Stair-free                  1600    3120     0.1100    0.1653    0.1051    1.0987         2.19
+ grid 40 x 40, Covered walkway             1600    3120     0.2027    0.2117    0.1805    0.2645         4.03
+ grid 40 x 40, Stair-free, covered         1600    3120     0.1849    0.3267    0.1541    2.7369         3.68
+ grid 160 x 160, Shortest                 25600   50880     3.7888    3.9990    3.2437    8.1132         3.38
+ grid 160 x 160, Stair-free               25600   50880     4.4264    4.9491    4.0042   10.4291         3.95
+ grid 160 x 160, Covered walkway          25600   50880     5.7772    6.3233    4.9823   12.5055         5.16
+ grid 160 x 160, Stair-free, covered      25600   50880     5.8109    6.2666    5.2774   10.4225         5.19
+
+ raw trials written to test/benchmark_results.csv (780 rows); checksum 751296827615

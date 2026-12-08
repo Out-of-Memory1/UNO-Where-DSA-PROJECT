@@ -1,0 +1,781 @@
+experiment,configuration,size,trial,nanoseconds
+B1,campus all 930 pairs,31,1,4611125
+B1,campus all 930 pairs,31,2,4828080
+B1,campus all 930 pairs,31,3,9329680
+B1,campus all 930 pairs,31,4,5394297
+B1,campus all 930 pairs,31,5,4602723
+B1,campus all 930 pairs,31,6,4548260
+B1,campus all 930 pairs,31,7,4499091
+B1,campus all 930 pairs,31,8,4721028
+B1,campus all 930 pairs,31,9,4765112
+B1,campus all 930 pairs,31,10,6892019
+B1,campus all 930 pairs,31,11,4467334
+B1,campus all 930 pairs,31,12,4573493
+B1,campus all 930 pairs,31,13,4495560
+B1,campus all 930 pairs,31,14,4709078
+B1,campus all 930 pairs,31,15,4541330
+B1,campus all 930 pairs,31,16,4690975
+B1,campus all 930 pairs,31,17,4629456
+B1,campus all 930 pairs,31,18,4383692
+B1,campus all 930 pairs,31,19,4908217
+B1,campus all 930 pairs,31,20,4722924
+B1,grid corner to corner,400,1,109726
+B1,grid corner to corner,400,2,122809
+B1,grid corner to corner,400,3,120133
+B1,grid corner to corner,400,4,161997
+B1,grid corner to corner,400,5,127623
+B1,grid corner to corner,400,6,126101
+B1,grid corner to corner,400,7,119420
+B1,grid corner to corner,400,8,121850
+B1,grid corner to corner,400,9,119233
+B1,grid corner to corner,400,10,128710
+B1,grid corner to corner,400,11,110516
+B1,grid corner to corner,400,12,157355
+B1,grid corner to corner,400,13,106894
+B1,grid corner to corner,400,14,111170
+B1,grid corner to corner,400,15,118149
+B1,grid corner to corner,400,16,116332
+B1,grid corner to corner,400,17,113916
+B1,grid corner to corner,400,18,113712
+B1,grid corner to corner,400,19,113241
+B1,grid corner to corner,400,20,705159
+B1,grid corner to corner,1600,1,221178
+B1,grid corner to corner,1600,2,307467
+B1,grid corner to corner,1600,3,242143
+B1,grid corner to corner,1600,4,242360
+B1,grid corner to corner,1600,5,291361
+B1,grid corner to corner,1600,6,270036
+B1,grid corner to corner,1600,7,241246
+B1,grid corner to corner,1600,8,240055
+B1,grid corner to corner,1600,9,297981
+B1,grid corner to corner,1600,10,227663
+B1,grid corner to corner,1600,11,316946
+B1,grid corner to corner,1600,12,271758
+B1,grid corner to corner,1600,13,236215
+B1,grid corner to corner,1600,14,222431
+B1,grid corner to corner,1600,15,228251
+B1,grid corner to corner,1600,16,272875
+B1,grid corner to corner,1600,17,234671
+B1,grid corner to corner,1600,18,221477
+B1,grid corner to corner,1600,19,229613
+B1,grid corner to corner,1600,20,246646
+B1,grid corner to corner,6400,1,941692
+B1,grid corner to corner,6400,2,1163502
+B1,grid corner to corner,6400,3,1181593
+B1,grid corner to corner,6400,4,1160417
+B1,grid corner to corner,6400,5,1309099
+B1,grid corner to corner,6400,6,1005889
+B1,grid corner to corner,6400,7,1165229
+B1,grid corner to corner,6400,8,1182586
+B1,grid corner to corner,6400,9,1050682
+B1,grid corner to corner,6400,10,1080791
+B1,grid corner to corner,6400,11,936980
+B1,grid corner to corner,6400,12,1204164
+B1,grid corner to corner,6400,13,1185740
+B1,grid corner to corner,6400,14,916906
+B1,grid corner to corner,6400,15,964050
+B1,grid corner to corner,6400,16,1091503
+B1,grid corner to corner,6400,17,978209
+B1,grid corner to corner,6400,18,1129832
+B1,grid corner to corner,6400,19,1011566
+B1,grid corner to corner,6400,20,1104286
+B1,grid corner to corner,25600,1,7590840
+B1,grid corner to corner,25600,2,6901953
+B1,grid corner to corner,25600,3,7052461
+B1,grid corner to corner,25600,4,6627091
+B1,grid corner to corner,25600,5,6650190
+B1,grid corner to corner,25600,6,6022064
+B1,grid corner to corner,25600,7,5802580
+B1,grid corner to corner,25600,8,5757354
+B1,grid corner to corner,25600,9,5287226
+B1,grid corner to corner,25600,10,5738033
+B1,grid corner to corner,25600,11,5178967
+B1,grid corner to corner,25600,12,5696043
+B1,grid corner to corner,25600,13,5337569
+B1,grid corner to corner,25600,14,4999997
+B1,grid corner to corner,25600,15,4877320
+B1,grid corner to corner,25600,16,5533272
+B1,grid corner to corner,25600,17,5390844
+B1,grid corner to corner,25600,18,5277056
+B1,grid corner to corner,25600,19,5681470
+B1,grid corner to corner,25600,20,4782555
+B2,balanced build,1000,1,2234861
+B2,balanced build,1000,2,2146198
+B2,balanced build,1000,3,1964365
+B2,balanced build,1000,4,2188877
+B2,balanced build,1000,5,1808208
+B2,balanced build,1000,6,1910238
+B2,balanced build,1000,7,1844128
+B2,balanced build,1000,8,1880812
+B2,balanced build,1000,9,1525900
+B2,balanced build,1000,10,1109308
+B2,balanced build,1000,11,1159339
+B2,balanced build,1000,12,1164212
+B2,balanced build,1000,13,1133951
+B2,balanced build,1000,14,1117082
+B2,balanced build,1000,15,1182295
+B2,balanced build,1000,16,1160226
+B2,balanced build,1000,17,1078447
+B2,balanced build,1000,18,1205095
+B2,balanced build,1000,19,1065064
+B2,balanced build,1000,20,1076314
+B2,balanced prefix search x1000,1000,1,6445388
+B2,balanced prefix search x1000,1000,2,2972541
+B2,balanced prefix search x1000,1000,3,2810727
+B2,balanced prefix search x1000,1000,4,2660230
+B2,balanced prefix search x1000,1000,5,2632831
+B2,balanced prefix search x1000,1000,6,2594983
+B2,balanced prefix search x1000,1000,7,2519799
+B2,balanced prefix search x1000,1000,8,2481382
+B2,balanced prefix search x1000,1000,9,2513799
+B2,balanced prefix search x1000,1000,10,2587630
+B2,balanced prefix search x1000,1000,11,2497432
+B2,balanced prefix search x1000,1000,12,2487318
+B2,balanced prefix search x1000,1000,13,2586603
+B2,balanced prefix search x1000,1000,14,2475923
+B2,balanced prefix search x1000,1000,15,2557368
+B2,balanced prefix search x1000,1000,16,2541711
+B2,balanced prefix search x1000,1000,17,2609193
+B2,balanced prefix search x1000,1000,18,2629194
+B2,balanced prefix search x1000,1000,19,2615021
+B2,balanced prefix search x1000,1000,20,2632075
+B2,balanced build,10000,1,16585863
+B2,balanced build,10000,2,16577121
+B2,balanced build,10000,3,15209973
+B2,balanced build,10000,4,12835324
+B2,balanced build,10000,5,11099757
+B2,balanced build,10000,6,19815025
+B2,balanced build,10000,7,21458357
+B2,balanced build,10000,8,16864017
+B2,balanced build,10000,9,18861433
+B2,balanced build,10000,10,15199917
+B2,balanced build,10000,11,12774007
+B2,balanced build,10000,12,13821462
+B2,balanced build,10000,13,10032529
+B2,balanced build,10000,14,15036196
+B2,balanced build,10000,15,13344153
+B2,balanced build,10000,16,12523135
+B2,balanced build,10000,17,12771372
+B2,balanced build,10000,18,13309362
+B2,balanced build,10000,19,12225518
+B2,balanced build,10000,20,12368417
+B2,balanced prefix search x1000,10000,1,4416034
+B2,balanced prefix search x1000,10000,2,3766865
+B2,balanced prefix search x1000,10000,3,2830040
+B2,balanced prefix search x1000,10000,4,2590189
+B2,balanced prefix search x1000,10000,5,11654707
+B2,balanced prefix search x1000,10000,6,2343294
+B2,balanced prefix search x1000,10000,7,1218642
+B2,balanced prefix search x1000,10000,8,1121082
+B2,balanced prefix search x1000,10000,9,1163277
+B2,balanced prefix search x1000,10000,10,1081228
+B2,balanced prefix search x1000,10000,11,1069960
+B2,balanced prefix search x1000,10000,12,1129870
+B2,balanced prefix search x1000,10000,13,1095144
+B2,balanced prefix search x1000,10000,14,1077055
+B2,balanced prefix search x1000,10000,15,1070642
+B2,balanced prefix search x1000,10000,16,1120199
+B2,balanced prefix search x1000,10000,17,1076734
+B2,balanced prefix search x1000,10000,18,1104718
+B2,balanced prefix search x1000,10000,19,1107549
+B2,balanced prefix search x1000,10000,20,1090267
+B2,balanced build,100000,1,344348855
+B2,balanced build,100000,2,273577131
+B2,balanced build,100000,3,317628847
+B2,balanced build,100000,4,202978842
+B2,balanced build,100000,5,255536314
+B2,balanced build,100000,6,221976495
+B2,balanced build,100000,7,304139543
+B2,balanced build,100000,8,337562013
+B2,balanced build,100000,9,287392069
+B2,balanced build,100000,10,253508450
+B2,balanced build,100000,11,217317266
+B2,balanced build,100000,12,257517649
+B2,balanced build,100000,13,251859942
+B2,balanced build,100000,14,256589707
+B2,balanced build,100000,15,191500625
+B2,balanced build,100000,16,242854716
+B2,balanced build,100000,17,240194150
+B2,balanced build,100000,18,200806560
+B2,balanced build,100000,19,262599670
+B2,balanced build,100000,20,286107394
+B2,balanced prefix search x1000,100000,1,9345667
+B2,balanced prefix search x1000,100000,2,11736583
+B2,balanced prefix search x1000,100000,3,8243942
+B2,balanced prefix search x1000,100000,4,7823402
+B2,balanced prefix search x1000,100000,5,7876322
+B2,balanced prefix search x1000,100000,6,7060860
+B2,balanced prefix search x1000,100000,7,7184382
+B2,balanced prefix search x1000,100000,8,6938620
+B2,balanced prefix search x1000,100000,9,5497451
+B2,balanced prefix search x1000,100000,10,4950523
+B2,balanced prefix search x1000,100000,11,3959442
+B2,balanced prefix search x1000,100000,12,3811940
+B2,balanced prefix search x1000,100000,13,3655690
+B2,balanced prefix search x1000,100000,14,3487595
+B2,balanced prefix search x1000,100000,15,3528473
+B2,balanced prefix search x1000,100000,16,3631189
+B2,balanced prefix search x1000,100000,17,128261820
+B2,balanced prefix search x1000,100000,18,4719959
+B2,balanced prefix search x1000,100000,19,4324081
+B2,balanced prefix search x1000,100000,20,3766628
+B2,skewed build,1000,1,688326
+B2,skewed build,1000,2,715609
+B2,skewed build,1000,3,655234
+B2,skewed build,1000,4,722281
+B2,skewed build,1000,5,724256
+B2,skewed build,1000,6,917267
+B2,skewed build,1000,7,753254
+B2,skewed build,1000,8,663926
+B2,skewed build,1000,9,730046
+B2,skewed build,1000,10,739396
+B2,skewed build,1000,11,736758
+B2,skewed build,1000,12,685068
+B2,skewed build,1000,13,773132
+B2,skewed build,1000,14,695008
+B2,skewed build,1000,15,671098
+B2,skewed build,1000,16,787112
+B2,skewed build,1000,17,691893
+B2,skewed build,1000,18,734121
+B2,skewed build,1000,19,712763
+B2,skewed build,1000,20,951031
+B2,skewed prefix search x1000,1000,1,723763
+B2,skewed prefix search x1000,1000,2,929555
+B2,skewed prefix search x1000,1000,3,904937
+B2,skewed prefix search x1000,1000,4,843674
+B2,skewed prefix search x1000,1000,5,916328
+B2,skewed prefix search x1000,1000,6,755972
+B2,skewed prefix search x1000,1000,7,705452
+B2,skewed prefix search x1000,1000,8,812837
+B2,skewed prefix search x1000,1000,9,838741
+B2,skewed prefix search x1000,1000,10,806372
+B2,skewed prefix search x1000,1000,11,809286
+B2,skewed prefix search x1000,1000,12,796747
+B2,skewed prefix search x1000,1000,13,736386
+B2,skewed prefix search x1000,1000,14,866983
+B2,skewed prefix search x1000,1000,15,783333
+B2,skewed prefix search x1000,1000,16,791821
+B2,skewed prefix search x1000,1000,17,810557
+B2,skewed prefix search x1000,1000,18,738722
+B2,skewed prefix search x1000,1000,19,947097
+B2,skewed prefix search x1000,1000,20,841304
+B2,skewed build,10000,1,9012757
+B2,skewed build,10000,2,35141806
+B2,skewed build,10000,3,10667823
+B2,skewed build,10000,4,10634462
+B2,skewed build,10000,5,10372210
+B2,skewed build,10000,6,10019449
+B2,skewed build,10000,7,10379071
+B2,skewed build,10000,8,21738015
+B2,skewed build,10000,9,18872684
+B2,skewed build,10000,10,19144732
+B2,skewed build,10000,11,18533150
+B2,skewed build,10000,12,19428922
+B2,skewed build,10000,13,15895747
+B2,skewed build,10000,14,18292573
+B2,skewed build,10000,15,15216882
+B2,skewed build,10000,16,10210316
+B2,skewed build,10000,17,9096955
+B2,skewed build,10000,18,9685870
+B2,skewed build,10000,19,9645868
+B2,skewed build,10000,20,10061674
+B2,skewed prefix search x1000,10000,1,8123783
+B2,skewed prefix search x1000,10000,2,11728748
+B2,skewed prefix search x1000,10000,3,9265432
+B2,skewed prefix search x1000,10000,4,9526127
+B2,skewed prefix search x1000,10000,5,9248719
+B2,skewed prefix search x1000,10000,6,8812192
+B2,skewed prefix search x1000,10000,7,8873652
+B2,skewed prefix search x1000,10000,8,8979558
+B2,skewed prefix search x1000,10000,9,9473235
+B2,skewed prefix search x1000,10000,10,8839523
+B2,skewed prefix search x1000,10000,11,6831620
+B2,skewed prefix search x1000,10000,12,6171989
+B2,skewed prefix search x1000,10000,13,5597752
+B2,skewed prefix search x1000,10000,14,6440632
+B2,skewed prefix search x1000,10000,15,5327529
+B2,skewed prefix search x1000,10000,16,4402087
+B2,skewed prefix search x1000,10000,17,4001608
+B2,skewed prefix search x1000,10000,18,4196037
+B2,skewed prefix search x1000,10000,19,4346421
+B2,skewed prefix search x1000,10000,20,4151706
+B2,skewed build,100000,1,273642017
+B2,skewed build,100000,2,254804514
+B2,skewed build,100000,3,263278169
+B2,skewed build,100000,4,305268108
+B2,skewed build,100000,5,246296967
+B2,skewed build,100000,6,253164532
+B2,skewed build,100000,7,306289941
+B2,skewed build,100000,8,198746774
+B2,skewed build,100000,9,233456356
+B2,skewed build,100000,10,312074270
+B2,skewed build,100000,11,288173690
+B2,skewed build,100000,12,269595192
+B2,skewed build,100000,13,318822471
+B2,skewed build,100000,14,167258367
+B2,skewed build,100000,15,240560547
+B2,skewed build,100000,16,164767915
+B2,skewed build,100000,17,239358611
+B2,skewed build,100000,18,152684757
+B2,skewed build,100000,19,236837103
+B2,skewed build,100000,20,307494730
+B2,skewed prefix search x1000,100000,1,84956081
+B2,skewed prefix search x1000,100000,2,90558714
+B2,skewed prefix search x1000,100000,3,94643832
+B2,skewed prefix search x1000,100000,4,88712470
+B2,skewed prefix search x1000,100000,5,89771885
+B2,skewed prefix search x1000,100000,6,92515019
+B2,skewed prefix search x1000,100000,7,91204995
+B2,skewed prefix search x1000,100000,8,72222650
+B2,skewed prefix search x1000,100000,9,55806093
+B2,skewed prefix search x1000,100000,10,54973027
+B2,skewed prefix search x1000,100000,11,56918363
+B2,skewed prefix search x1000,100000,12,52463109
+B2,skewed prefix search x1000,100000,13,55997214
+B2,skewed prefix search x1000,100000,14,46656859
+B2,skewed prefix search x1000,100000,15,39331698
+B2,skewed prefix search x1000,100000,16,40408419
+B2,skewed prefix search x1000,100000,17,41512153
+B2,skewed prefix search x1000,100000,18,40003660
+B2,skewed prefix search x1000,100000,19,39868651
+B2,skewed prefix search x1000,100000,20,40506246
+B3,load factor 0.25,100000,1,1918542
+B3,load factor 0.25,100000,2,1806706
+B3,load factor 0.25,100000,3,1872384
+B3,load factor 0.25,100000,4,1849704
+B3,load factor 0.25,100000,5,1856321
+B3,load factor 0.25,100000,6,1831882
+B3,load factor 0.25,100000,7,1963125
+B3,load factor 0.25,100000,8,1783534
+B3,load factor 0.25,100000,9,1727020
+B3,load factor 0.25,100000,10,1846751
+B3,load factor 0.25,100000,11,1677443
+B3,load factor 0.25,100000,12,1670888
+B3,load factor 0.25,100000,13,1658759
+B3,load factor 0.25,100000,14,1707000
+B3,load factor 0.25,100000,15,1627822
+B3,load factor 0.25,100000,16,1775644
+B3,load factor 0.25,100000,17,2646759
+B3,load factor 0.25,100000,18,2022992
+B3,load factor 0.25,100000,19,1954029
+B3,load factor 0.25,100000,20,1876417
+B3,load factor 0.5,100000,1,1770661
+B3,load factor 0.5,100000,2,1796283
+B3,load factor 0.5,100000,3,1949506
+B3,load factor 0.5,100000,4,1744764
+B3,load factor 0.5,100000,5,1698689
+B3,load factor 0.5,100000,6,1709769
+B3,load factor 0.5,100000,7,1796720
+B3,load factor 0.5,100000,8,1859618
+B3,load factor 0.5,100000,9,1859621
+B3,load factor 0.5,100000,10,1816063
+B3,load factor 0.5,100000,11,1833409
+B3,load factor 0.5,100000,12,1713126
+B3,load factor 0.5,100000,13,1693897
+B3,load factor 0.5,100000,14,1691315
+B3,load factor 0.5,100000,15,1701573
+B3,load factor 0.5,100000,16,1652984
+B3,load factor 0.5,100000,17,1753911
+B3,load factor 0.5,100000,18,1685851
+B3,load factor 0.5,100000,19,1703257
+B3,load factor 0.5,100000,20,1695917
+B3,load factor 0.75,100000,1,1733913
+B3,load factor 0.75,100000,2,1811372
+B3,load factor 0.75,100000,3,1734202
+B3,load factor 0.75,100000,4,2098125
+B3,load factor 0.75,100000,5,1744327
+B3,load factor 0.75,100000,6,1897938
+B3,load factor 0.75,100000,7,1656263
+B3,load factor 0.75,100000,8,1896531
+B3,load factor 0.75,100000,9,1692647
+B3,load factor 0.75,100000,10,1735863
+B3,load factor 0.75,100000,11,1663847
+B3,load factor 0.75,100000,12,1693118
+B3,load factor 0.75,100000,13,1698862
+B3,load factor 0.75,100000,14,1650867
+B3,load factor 0.75,100000,15,1737064
+B3,load factor 0.75,100000,16,1693829
+B3,load factor 0.75,100000,17,1736667
+B3,load factor 0.75,100000,18,1655260
+B3,load factor 0.75,100000,19,1690103
+B3,load factor 0.75,100000,20,1740890
+B3,load factor 1.0,100000,1,2280468
+B3,load factor 1.0,100000,2,2154085
+B3,load factor 1.0,100000,3,2249869
+B3,load factor 1.0,100000,4,2190657
+B3,load factor 1.0,100000,5,2192649
+B3,load factor 1.0,100000,6,2303308
+B3,load factor 1.0,100000,7,2381503
+B3,load factor 1.0,100000,8,2194133
+B3,load factor 1.0,100000,9,2138131
+B3,load factor 1.0,100000,10,2231229
+B3,load factor 1.0,100000,11,2148915
+B3,load factor 1.0,100000,12,2522754
+B3,load factor 1.0,100000,13,2146281
+B3,load factor 1.0,100000,14,2234437
+B3,load factor 1.0,100000,15,2150395
+B3,load factor 1.0,100000,16,2195664
+B3,load factor 1.0,100000,17,2193669
+B3,load factor 1.0,100000,18,2147771
+B3,load factor 1.0,100000,19,2221775
+B3,load factor 1.0,100000,20,2357029
+B3,load factor 2.0,100000,1,4131178
+B3,load factor 2.0,100000,2,4158819
+B3,load factor 2.0,100000,3,4252928
+B3,load factor 2.0,100000,4,3342857
+B3,load factor 2.0,100000,5,3377082
+B3,load factor 2.0,100000,6,3216929
+B3,load factor 2.0,100000,7,3229496
+B3,load factor 2.0,100000,8,3201754
+B3,load factor 2.0,100000,9,3213079
+B3,load factor 2.0,100000,10,3272655
+B3,load factor 2.0,100000,11,3188309
+B3,load factor 2.0,100000,12,3203543
+B3,load factor 2.0,100000,13,3181808
+B3,load factor 2.0,100000,14,3130338
+B3,load factor 2.0,100000,15,3213582
+B3,load factor 2.0,100000,16,3189934
+B3,load factor 2.0,100000,17,3184220
+B3,load factor 2.0,100000,18,3191247
+B3,load factor 2.0,100000,19,3139317
+B3,load factor 2.0,100000,20,3349447
+B3,load factor 4.0,100000,1,4936573
+B3,load factor 4.0,100000,2,4959663
+B3,load factor 4.0,100000,3,5005021
+B3,load factor 4.0,100000,4,4929032
+B3,load factor 4.0,100000,5,5208047
+B3,load factor 4.0,100000,6,4997572
+B3,load factor 4.0,100000,7,4994007
+B3,load factor 4.0,100000,8,4950075
+B3,load factor 4.0,100000,9,4956406
+B3,load factor 4.0,100000,10,4920813
+B3,load factor 4.0,100000,11,4975138
+B3,load factor 4.0,100000,12,5062392
+B3,load factor 4.0,100000,13,4981420
+B3,load factor 4.0,100000,14,4934626
+B3,load factor 4.0,100000,15,4975640
+B3,load factor 4.0,100000,16,4912463
+B3,load factor 4.0,100000,17,4929541
+B3,load factor 4.0,100000,18,4963338
+B3,load factor 4.0,100000,19,5031776
+B3,load factor 4.0,100000,20,5045063
+B4,random integers,1000,1,369653
+B4,random integers,1000,2,366121
+B4,random integers,1000,3,383584
+B4,random integers,1000,4,360826
+B4,random integers,1000,5,377492
+B4,random integers,1000,6,371036
+B4,random integers,1000,7,393768
+B4,random integers,1000,8,395424
+B4,random integers,1000,9,319658
+B4,random integers,1000,10,312070
+B4,random integers,1000,11,327513
+B4,random integers,1000,12,322875
+B4,random integers,1000,13,316495
+B4,random integers,1000,14,332548
+B4,random integers,1000,15,322782
+B4,random integers,1000,16,316970
+B4,random integers,1000,17,327246
+B4,random integers,1000,18,317276
+B4,random integers,1000,19,335481
+B4,random integers,1000,20,337991
+B4,random integers,10000,1,1569460
+B4,random integers,10000,2,1601987
+B4,random integers,10000,3,1580186
+B4,random integers,10000,4,1600146
+B4,random integers,10000,5,1563459
+B4,random integers,10000,6,1536048
+B4,random integers,10000,7,1635733
+B4,random integers,10000,8,1544171
+B4,random integers,10000,9,1663063
+B4,random integers,10000,10,1569336
+B4,random integers,10000,11,1616057
+B4,random integers,10000,12,1566078
+B4,random integers,10000,13,1551252
+B4,random integers,10000,14,1579340
+B4,random integers,10000,15,1546433
+B4,random integers,10000,16,1492327
+B4,random integers,10000,17,1523929
+B4,random integers,10000,18,1484594
+B4,random integers,10000,19,1524408
+B4,random integers,10000,20,1569372
+B4,random integers,100000,1,19854304
+B4,random integers,100000,2,20616995
+B4,random integers,100000,3,20185987
+B4,random integers,100000,4,20220266
+B4,random integers,100000,5,20288491
+B4,random integers,100000,6,28816891
+B4,random integers,100000,7,31278179
+B4,random integers,100000,8,29422762
+B4,random integers,100000,9,30483019
+B4,random integers,100000,10,29250927
+B4,random integers,100000,11,28890773
+B4,random integers,100000,12,29386059
+B4,random integers,100000,13,132732268
+B4,random integers,100000,14,21412066
+B4,random integers,100000,15,20387326
+B4,random integers,100000,16,24473997
+B4,random integers,100000,17,27983989
+B4,random integers,100000,18,23049101
+B4,random integers,100000,19,21087905
+B4,random integers,100000,20,26506170
+B4,random integers,1000000,1,601958414
+B4,random integers,1000000,2,461916838
+B4,random integers,1000000,3,466129726
+B4,random integers,1000000,4,452348652
+B4,random integers,1000000,5,467997080
+B4,random integers,1000000,6,450685525
+B4,random integers,1000000,7,452365750
+B4,random integers,1000000,8,452187803
+B4,random integers,1000000,9,439663977
+B4,random integers,1000000,10,453577083
+B4,random integers,1000000,11,453717235
+B4,random integers,1000000,12,457674978
+B4,random integers,1000000,13,498387264
+B4,random integers,1000000,14,444420098
+B4,random integers,1000000,15,467425289
+B4,random integers,1000000,16,496877411
+B4,random integers,1000000,17,444233151
+B4,random integers,1000000,18,510476514
+B4,random integers,1000000,19,568362009
+B4,random integers,1000000,20,532275356
+B5,campus all pairs SHORTEST,31,1,715063
+B5,campus all pairs SHORTEST,31,2,817804
+B5,campus all pairs SHORTEST,31,3,660181
+B5,campus all pairs SHORTEST,31,4,3285145
+B5,campus all pairs SHORTEST,31,5,663966
+B5,campus all pairs SHORTEST,31,6,1037244
+B5,campus all pairs SHORTEST,31,7,714514
+B5,campus all pairs SHORTEST,31,8,767137
+B5,campus all pairs SHORTEST,31,9,787339
+B5,campus all pairs SHORTEST,31,10,670875
+B5,campus all pairs SHORTEST,31,11,1955197
+B5,campus all pairs SHORTEST,31,12,1173265
+B5,campus all pairs SHORTEST,31,13,1039592
+B5,campus all pairs SHORTEST,31,14,2939958
+B5,campus all pairs SHORTEST,31,15,1366201
+B5,campus all pairs SHORTEST,31,16,740899
+B5,campus all pairs SHORTEST,31,17,688369
+B5,campus all pairs SHORTEST,31,18,1789438
+B5,campus all pairs SHORTEST,31,19,700312
+B5,campus all pairs SHORTEST,31,20,1032800
+B5,campus all pairs AVOID_STAIRS,31,1,4510020
+B5,campus all pairs AVOID_STAIRS,31,2,900441
+B5,campus all pairs AVOID_STAIRS,31,3,852088
+B5,campus all pairs AVOID_STAIRS,31,4,894769
+B5,campus all pairs AVOID_STAIRS,31,5,1063337
+B5,campus all pairs AVOID_STAIRS,31,6,1258579
+B5,campus all pairs AVOID_STAIRS,31,7,1220031
+B5,campus all pairs AVOID_STAIRS,31,8,1091859
+B5,campus all pairs AVOID_STAIRS,31,9,948462
+B5,campus all pairs AVOID_STAIRS,31,10,713087
+B5,campus all pairs AVOID_STAIRS,31,11,809967
+B5,campus all pairs AVOID_STAIRS,31,12,946004
+B5,campus all pairs AVOID_STAIRS,31,13,1079631
+B5,campus all pairs AVOID_STAIRS,31,14,2930371
+B5,campus all pairs AVOID_STAIRS,31,15,416907
+B5,campus all pairs AVOID_STAIRS,31,16,476379
+B5,campus all pairs AVOID_STAIRS,31,17,451346
+B5,campus all pairs AVOID_STAIRS,31,18,417126
+B5,campus all pairs AVOID_STAIRS,31,19,446760
+B5,campus all pairs AVOID_STAIRS,31,20,380412
+B5,campus all pairs COVERED,31,1,926478
+B5,campus all pairs COVERED,31,2,912770
+B5,campus all pairs COVERED,31,3,921183
+B5,campus all pairs COVERED,31,4,2420312
+B5,campus all pairs COVERED,31,5,1399247
+B5,campus all pairs COVERED,31,6,4423068
+B5,campus all pairs COVERED,31,7,1864742
+B5,campus all pairs COVERED,31,8,894103
+B5,campus all pairs COVERED,31,9,881966
+B5,campus all pairs COVERED,31,10,2961233
+B5,campus all pairs COVERED,31,11,901346
+B5,campus all pairs COVERED,31,12,904655
+B5,campus all pairs COVERED,31,13,884233
+B5,campus all pairs COVERED,31,14,877815
+B5,campus all pairs COVERED,31,15,951052
+B5,campus all pairs COVERED,31,16,895964
+B5,campus all pairs COVERED,31,17,948672
+B5,campus all pairs COVERED,31,18,839986
+B5,campus all pairs COVERED,31,19,908344
+B5,campus all pairs COVERED,31,20,2493906
+B5,campus all pairs COVERED_AVOID_STAIRS,31,1,668002
+B5,campus all pairs COVERED_AVOID_STAIRS,31,2,5119127
+B5,campus all pairs COVERED_AVOID_STAIRS,31,3,885442
+B5,campus all pairs COVERED_AVOID_STAIRS,31,4,921631
+B5,campus all pairs COVERED_AVOID_STAIRS,31,5,2042361
+B5,campus all pairs COVERED_AVOID_STAIRS,31,6,859989
+B5,campus all pairs COVERED_AVOID_STAIRS,31,7,889655
+B5,campus all pairs COVERED_AVOID_STAIRS,31,8,944095
+B5,campus all pairs COVERED_AVOID_STAIRS,31,9,1067984
+B5,campus all pairs COVERED_AVOID_STAIRS,31,10,7740450
+B5,campus all pairs COVERED_AVOID_STAIRS,31,11,749906
+B5,campus all pairs COVERED_AVOID_STAIRS,31,12,644719
+B5,campus all pairs COVERED_AVOID_STAIRS,31,13,610722
+B5,campus all pairs COVERED_AVOID_STAIRS,31,14,2005395
+B5,campus all pairs COVERED_AVOID_STAIRS,31,15,599983
+B5,campus all pairs COVERED_AVOID_STAIRS,31,16,604851
+B5,campus all pairs COVERED_AVOID_STAIRS,31,17,652413
+B5,campus all pairs COVERED_AVOID_STAIRS,31,18,2299966
+B5,campus all pairs COVERED_AVOID_STAIRS,31,19,812921
+B5,campus all pairs COVERED_AVOID_STAIRS,31,20,648345
+B5,attributed grid SHORTEST,1600,1,145047
+B5,attributed grid SHORTEST,1600,2,148308
+B5,attributed grid SHORTEST,1600,3,124571
+B5,attributed grid SHORTEST,1600,4,113070
+B5,attributed grid SHORTEST,1600,5,103959
+B5,attributed grid SHORTEST,1600,6,85062
+B5,attributed grid SHORTEST,1600,7,84835
+B5,attributed grid SHORTEST,1600,8,79767
+B5,attributed grid SHORTEST,1600,9,82936
+B5,attributed grid SHORTEST,1600,10,78203
+B5,attributed grid SHORTEST,1600,11,114640
+B5,attributed grid SHORTEST,1600,12,78339
+B5,attributed grid SHORTEST,1600,13,77138
+B5,attributed grid SHORTEST,1600,14,76195
+B5,attributed grid SHORTEST,1600,15,76514
+B5,attributed grid SHORTEST,1600,16,75199
+B5,attributed grid SHORTEST,1600,17,75750
+B5,attributed grid SHORTEST,1600,18,77936
+B5,attributed grid SHORTEST,1600,19,73060
+B5,attributed grid SHORTEST,1600,20,75008
+B5,attributed grid AVOID_STAIRS,1600,1,111449
+B5,attributed grid AVOID_STAIRS,1600,2,111334
+B5,attributed grid AVOID_STAIRS,1600,3,108171
+B5,attributed grid AVOID_STAIRS,1600,4,105127
+B5,attributed grid AVOID_STAIRS,1600,5,106220
+B5,attributed grid AVOID_STAIRS,1600,6,132990
+B5,attributed grid AVOID_STAIRS,1600,7,107315
+B5,attributed grid AVOID_STAIRS,1600,8,109990
+B5,attributed grid AVOID_STAIRS,1600,9,106692
+B5,attributed grid AVOID_STAIRS,1600,10,106097
+B5,attributed grid AVOID_STAIRS,1600,11,1098668
+B5,attributed grid AVOID_STAIRS,1600,12,151940
+B5,attributed grid AVOID_STAIRS,1600,13,115267
+B5,attributed grid AVOID_STAIRS,1600,14,108519
+B5,attributed grid AVOID_STAIRS,1600,15,157242
+B5,attributed grid AVOID_STAIRS,1600,16,123626
+B5,attributed grid AVOID_STAIRS,1600,17,110021
+B5,attributed grid AVOID_STAIRS,1600,18,105675
+B5,attributed grid AVOID_STAIRS,1600,19,110028
+B5,attributed grid AVOID_STAIRS,1600,20,120471
+B5,attributed grid COVERED,1600,1,219793
+B5,attributed grid COVERED,1600,2,263058
+B5,attributed grid COVERED,1600,3,204216
+B5,attributed grid COVERED,1600,4,201134
+B5,attributed grid COVERED,1600,5,199893
+B5,attributed grid COVERED,1600,6,195925
+B5,attributed grid COVERED,1600,7,245234
+B5,attributed grid COVERED,1600,8,198222
+B5,attributed grid COVERED,1600,9,264497
+B5,attributed grid COVERED,1600,10,199698
+B5,attributed grid COVERED,1600,11,230484
+B5,attributed grid COVERED,1600,12,220547
+B5,attributed grid COVERED,1600,13,221567
+B5,attributed grid COVERED,1600,14,180528
+B5,attributed grid COVERED,1600,15,184240
+B5,attributed grid COVERED,1600,16,213846
+B5,attributed grid COVERED,1600,17,191839
+B5,attributed grid COVERED,1600,18,220429
+B5,attributed grid COVERED,1600,19,189908
+B5,attributed grid COVERED,1600,20,189713
+B5,attributed grid COVERED_AVOID_STAIRS,1600,1,2736864
+B5,attributed grid COVERED_AVOID_STAIRS,1600,2,190504
+B5,attributed grid COVERED_AVOID_STAIRS,1600,3,190360
+B5,attributed grid COVERED_AVOID_STAIRS,1600,4,168405
+B5,attributed grid COVERED_AVOID_STAIRS,1600,5,159001
+B5,attributed grid COVERED_AVOID_STAIRS,1600,6,200594
+B5,attributed grid COVERED_AVOID_STAIRS,1600,7,315159
+B5,attributed grid COVERED_AVOID_STAIRS,1600,8,179389
+B5,attributed grid COVERED_AVOID_STAIRS,1600,9,200608
+B5,attributed grid COVERED_AVOID_STAIRS,1600,10,326004
+B5,attributed grid COVERED_AVOID_STAIRS,1600,11,234615
+B5,attributed grid COVERED_AVOID_STAIRS,1600,12,173583
+B5,attributed grid COVERED_AVOID_STAIRS,1600,13,159607
+B5,attributed grid COVERED_AVOID_STAIRS,1600,14,162918
+B5,attributed grid COVERED_AVOID_STAIRS,1600,15,201182
+B5,attributed grid COVERED_AVOID_STAIRS,1600,16,286314
+B5,attributed grid COVERED_AVOID_STAIRS,1600,17,161828
+B5,attributed grid COVERED_AVOID_STAIRS,1600,18,154083
+B5,attributed grid COVERED_AVOID_STAIRS,1600,19,156003
+B5,attributed grid COVERED_AVOID_STAIRS,1600,20,176268
+B5,attributed grid SHORTEST,25600,1,3867862
+B5,attributed grid SHORTEST,25600,2,3957050
+B5,attributed grid SHORTEST,25600,3,3552597
+B5,attributed grid SHORTEST,25600,4,3243744
+B5,attributed grid SHORTEST,25600,5,3948627
+B5,attributed grid SHORTEST,25600,6,3798673
+B5,attributed grid SHORTEST,25600,7,3691897
+B5,attributed grid SHORTEST,25600,8,3984750
+B5,attributed grid SHORTEST,25600,9,3705322
+B5,attributed grid SHORTEST,25600,10,3727975
+B5,attributed grid SHORTEST,25600,11,3768103
+B5,attributed grid SHORTEST,25600,12,3853116
+B5,attributed grid SHORTEST,25600,13,3498294
+B5,attributed grid SHORTEST,25600,14,3891148
+B5,attributed grid SHORTEST,25600,15,3778980
+B5,attributed grid SHORTEST,25600,16,3752460
+B5,attributed grid SHORTEST,25600,17,3722092
+B5,attributed grid SHORTEST,25600,18,8113170
+B5,attributed grid SHORTEST,25600,19,4202295
+B5,attributed grid SHORTEST,25600,20,3920858
+B5,attributed grid AVOID_STAIRS,25600,1,4352847
+B5,attributed grid AVOID_STAIRS,25600,2,4387720
+B5,attributed grid AVOID_STAIRS,25600,3,4465044
+B5,attributed grid AVOID_STAIRS,25600,4,4017202
+B5,attributed grid AVOID_STAIRS,25600,5,4035653
+B5,attributed grid AVOID_STAIRS,25600,6,4004230
+B5,attributed grid AVOID_STAIRS,25600,7,4371162
+B5,attributed grid AVOID_STAIRS,25600,8,4312608
+B5,attributed grid AVOID_STAIRS,25600,9,4344125
+B5,attributed grid AVOID_STAIRS,25600,10,10429136
+B5,attributed grid AVOID_STAIRS,25600,11,4989904
+B5,attributed grid AVOID_STAIRS,25600,12,4534946
+B5,attributed grid AVOID_STAIRS,25600,13,7614571
+B5,attributed grid AVOID_STAIRS,25600,14,4470500
+B5,attributed grid AVOID_STAIRS,25600,15,4928757
+B5,attributed grid AVOID_STAIRS,25600,16,4750981
+B5,attributed grid AVOID_STAIRS,25600,17,5276688
+B5,attributed grid AVOID_STAIRS,25600,18,4381945
+B5,attributed grid AVOID_STAIRS,25600,19,4148472
+B5,attributed grid AVOID_STAIRS,25600,20,5166484
+B5,attributed grid COVERED,25600,1,7544373
+B5,attributed grid COVERED,25600,2,5588952
+B5,attributed grid COVERED,25600,3,6072797
+B5,attributed grid COVERED,25600,4,8061702
+B5,attributed grid COVERED,25600,5,5719675
+B5,attributed grid COVERED,25600,6,5719140
+B5,attributed grid COVERED,25600,7,5415688
+B5,attributed grid COVERED,25600,8,5458473
+B5,attributed grid COVERED,25600,9,5116099
+B5,attributed grid COVERED,25600,10,5325713
+B5,attributed grid COVERED,25600,11,5319275
+B5,attributed grid COVERED,25600,12,4982265
+B5,attributed grid COVERED,25600,13,5357395
+B5,attributed grid COVERED,25600,14,12505509
+B5,attributed grid COVERED,25600,15,6905870
+B5,attributed grid COVERED,25600,16,6628511
+B5,attributed grid COVERED,25600,17,6508801
+B5,attributed grid COVERED,25600,18,6381740
+B5,attributed grid COVERED,25600,19,6019444
+B5,attributed grid COVERED,25600,20,5834676
+B5,attributed grid COVERED_AVOID_STAIRS,25600,1,5277440
+B5,attributed grid COVERED_AVOID_STAIRS,25600,2,10422538
+B5,attributed grid COVERED_AVOID_STAIRS,25600,3,5945344
+B5,attributed grid COVERED_AVOID_STAIRS,25600,4,5727194
+B5,attributed grid COVERED_AVOID_STAIRS,25600,5,5338888
+B5,attributed grid COVERED_AVOID_STAIRS,25600,6,5663944
+B5,attributed grid COVERED_AVOID_STAIRS,25600,7,5820691
+B5,attributed grid COVERED_AVOID_STAIRS,25600,8,5801041
+B5,attributed grid COVERED_AVOID_STAIRS,25600,9,5635298
+B5,attributed grid COVERED_AVOID_STAIRS,25600,10,5465617
+B5,attributed grid COVERED_AVOID_STAIRS,25600,11,6196791
+B5,attributed grid COVERED_AVOID_STAIRS,25600,12,5284093
+B5,attributed grid COVERED_AVOID_STAIRS,25600,13,6162205
+B5,attributed grid COVERED_AVOID_STAIRS,25600,14,6162864
+B5,attributed grid COVERED_AVOID_STAIRS,25600,15,5483705
+B5,attributed grid COVERED_AVOID_STAIRS,25600,16,8950777
+B5,attributed grid COVERED_AVOID_STAIRS,25600,17,5535385
+B5,attributed grid COVERED_AVOID_STAIRS,25600,18,6050934
+B5,attributed grid COVERED_AVOID_STAIRS,25600,19,6022572
+B5,attributed grid COVERED_AVOID_STAIRS,25600,20,8384072

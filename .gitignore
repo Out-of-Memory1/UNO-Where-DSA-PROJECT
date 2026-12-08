@@ -1,0 +1,10 @@
+build/
+out/
+bin/
+*.class
+*.jar
+.idea/
+*.iml
+.vscode/
+Thumbs.db
+desktop.ini

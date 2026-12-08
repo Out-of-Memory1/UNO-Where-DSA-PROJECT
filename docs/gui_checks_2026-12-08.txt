@@ -1,0 +1,22 @@
+GT-08 Keyboard navigation in the autocomplete suggestions
+  PASS Down + Enter picks the highlighted suggestion (Main Gate)
+  PASS focus moves on to the Destination field
+  PASS Escape closes the list without picking anything
+  PASS picking the destination with Enter runs the search and opens the result
+GT-09 Map zoom, drag and fit
+  PASS two wheel notches up zoom in (1.2 x 1.2 = 1.44)
+  PASS dragging pans the map by the mouse movement (60, 42)
+  PASS the + button zooms in further
+  PASS Fit restores zoom 1.0 and removes the pan
+GT-11 Accessibility switches with mouse and keyboard
+  PASS clicking Avoid Stairs turns it On and selects the stair-free preference
+  PASS the badge on the card shows the preference (Stair-free)
+  PASS Space on the focused Covered Walkway switch turns it On (both preferences)
+  PASS Space again turns it Off
+GT-10 Replaying a recent search from the History screen
+  PASS the stair-free search is listed with its preference
+  PASS tapping it opens the result for Gymnasium -> Sta. Monica Retreat House
+  PASS the replayed route is the stair-free one (heading STAIR-FREE ROUTE)
+  PASS the Routes screen switches now show Avoid Stairs on
+
+GUI checks passed: 16 failed: 0

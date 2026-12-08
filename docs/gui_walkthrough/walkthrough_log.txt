@@ -1,0 +1,669 @@
+== 43a.png
+    UNO-Where
+    UNO-R CAMPUS NAVIGATOR
+    ● Offline
+    EST. 1941
+    ◉ Bacolod City, Philippines
+    UNO-Where
+    University of Negros Occidental - Recoletos
+    Navigate halls, offices and campus facilities with ease - building to building.
+    31 buildings · 32 walkways · loaded offline
+    ● Smart Campus Features
+    ✓
+    Building-to-building routes Shortest walking path between any two campus buildings, with exact distances.
+    ✓
+    Turn-by-turn directions Step-by-step walking instructions with landmark buildings, fully offline.
+    ✓
+    Accessibility filters Stair-free and covered-walkway routes: turn them on in Get Routes.
+== 43b.png
+    UNO-Where
+    UNO-R CAMPUS NAVIGATOR · SET ROUTE
+    ● Offline
+    ⚑ Campus Routing
+    Bacolod Main Campus
+    ◉
+    STARTING FROM
+    [field]
+    ◉
+    DESTINATION
+    [field]
+    ACCESSIBILITY FILTERS
+    Shortest
+    Covered Walkway Rain and intense sun protected
+    Avoid Stairs No stair climbing required
+    ➤ SUGGESTED CAMPUS PICKS
+    Tap a pick to set it as your destination.
+    Shortest path by Dijkstra's algorithm · runs offline
+== 45a.png
+    [list] 1 item(s), selected Main Gate
+    UNO-Where
+    UNO-R CAMPUS NAVIGATOR · SET ROUTE
+    ● Offline
+    ⚑ Campus Routing
+    Bacolod Main Campus
+    ◉
+    STARTING FROM
+    [field] main
+    ◉
+    DESTINATION
+    [field]
+    ACCESSIBILITY FILTERS
+    Shortest
+    Covered Walkway Rain and intense sun protected
+    Avoid Stairs No stair climbing required
+    ➤ SUGGESTED CAMPUS PICKS
+    Tap a pick to set it as your destination.
+    Shortest path by Dijkstra's algorithm · runs offline
+== 45b.png
+    [list] 7 item(s), selected Oratory of St. Nicholas of Tolentine
+    UNO-Where
+    UNO-R CAMPUS NAVIGATOR · SET ROUTE
+    ● Offline
+    ⚑ Campus Routing
+    Bacolod Main Campus
+    ◉
+    STARTING FROM
+    [field] Main Gate
+    ◉
+    DESTINATION
+    [field] st
+    ACCESSIBILITY FILTERS
+    Shortest
+    Covered Walkway Rain and intense sun protected
+    Avoid Stairs No stair climbing required
+    ➤ SUGGESTED CAMPUS PICKS
+    Tap a pick to set it as your destination.
+    Shortest path by Dijkstra's algorithm · runs offline
+== 45c.png
+    [list] 7 item(s), selected St. Joseph Hall
+    UNO-Where
+    UNO-R CAMPUS NAVIGATOR · SET ROUTE
+    ● Offline
+    ⚑ Campus Routing
+    Bacolod Main Campus
+    ◉
+    STARTING FROM
+    [field] Main Gate
+    ◉
+    DESTINATION
+    [field] st
+    ACCESSIBILITY FILTERS
+    Shortest
+    Covered Walkway Rain and intense sun protected
+    Avoid Stairs No stair climbing required
+    ➤ SUGGESTED CAMPUS PICKS
+    Tap a pick to set it as your destination.
+    Shortest path by Dijkstra's algorithm · runs offline
+== 46a.png
+    UNO-Where
+    SEARCH RESULTS · ROUTE MAP
+    ● Offline
+    ✔ SHORTEST CAMPUS ROUTE
+    ⏱ 3 min
+    Main Gate → St. Joseph Hall
+    Arrive 1:11 AM (232.72 m)
+    4 walkway(s)
+    3 building(s) passed
+    1 stair walkway(s)
+    233 m covered
+    TURN-BY-TURN DIRECTIONS
+    1
+    From Main Gate to St. Augustine Hall (39.21 m): Walk straight, then you will arrive at St. Augustine Hall. 39.21 m · 39.21 m so far
+    2
+    From St. Augustine Hall to Auditorium (100.64 m): From St. Augustine Hall, turn left, then use the stairs on your right; walk straight and you will arrive at the Auditorium. 100.64 m · 139.85 m so far
+    3
+    From Auditorium to St. Ezekiel Moreno Hall (53.47 m): Walk straight ahead. 53.47 m · 193.32 m so far
+    4
+    From St. Ezekiel Moreno Hall to St. Joseph Hall (39.40 m): Walk straight ahead. 39.40 m · 232.72 m so far
+    5
+    You have arrived at St. Joseph Hall.
+== 46b.png
+    UNO-Where
+    SEARCH RESULTS · ROUTE MAP
+    ● Offline
+    ✔ SHORTEST CAMPUS ROUTE
+    ⏱ 3 min
+    Main Gate → St. Joseph Hall
+    Arrive 1:11 AM (232.72 m)
+    4 walkway(s)
+    3 building(s) passed
+    1 stair walkway(s)
+    233 m covered
+    TURN-BY-TURN DIRECTIONS
+    1
+    From Main Gate to St. Augustine Hall (39.21 m): Walk straight, then you will arrive at St. Augustine Hall. 39.21 m · 39.21 m so far
+    2
+    From St. Augustine Hall to Auditorium (100.64 m): From St. Augustine Hall, turn left, then use the stairs on your right; walk straight and you will arrive at the Auditorium. 100.64 m · 139.85 m so far
+    3
+    From Auditorium to St. Ezekiel Moreno Hall (53.47 m): Walk straight ahead. 53.47 m · 193.32 m so far
+    4
+    From St. Ezekiel Moreno Hall to St. Joseph Hall (39.40 m): Walk straight ahead. 39.40 m · 232.72 m so far
+    5
+    You have arrived at St. Joseph Hall.
+== 47a.png
+    UNO-Where
+    UNO-R CAMPUS NAVIGATOR · SET ROUTE
+    ● Offline
+    ⚑ Campus Routing
+    Bacolod Main Campus
+    ◉
+    STARTING FROM
+    [field] St. Joseph Hall
+    ◉
+    DESTINATION
+    [field] Main Gate
+    ACCESSIBILITY FILTERS
+    Shortest
+    Covered Walkway Rain and intense sun protected
+    Avoid Stairs No stair climbing required
+    ➤ SUGGESTED CAMPUS PICKS
+    Tap a pick to set it as your destination.
+    Start and destination swapped.
+    Shortest path by Dijkstra's algorithm · runs offline
+== 47b.png
+    UNO-Where
+    SEARCH RESULTS · ROUTE MAP
+    ● Offline
+    ✔ SHORTEST CAMPUS ROUTE
+    ⏱ 3 min
+    St. Joseph Hall → Main Gate
+    Arrive 1:11 AM (232.72 m)
+    4 walkway(s)
+    3 building(s) passed
+    1 stair walkway(s)
+    233 m covered
+    TURN-BY-TURN DIRECTIONS
+    1
+    From St. Joseph Hall to St. Ezekiel Moreno Hall (39.40 m): Walk straight ahead. 39.40 m · 39.40 m so far
+    2
+    From St. Ezekiel Moreno Hall to Auditorium (53.47 m): Walk straight ahead. 53.47 m · 92.87 m so far
+    3
+    From Auditorium to St. Augustine Hall (100.64 m): From the Auditorium, walk straight back to the stairs, use the stairs, then turn right and you will arrive at St. Augustine Hall. 100.64 m · 193.51 m so far
+    4
+    From St. Augustine Hall to Main Gate (39.21 m): From St. Augustine Hall, walk straight and you will arrive at the Main Gate. 39.21 m · 232.72 m so far
+    5
+    You have arrived at Main Gate.
+== 48a.png
+    UNO-Where
+    UNO-R CAMPUS NAVIGATOR · SET ROUTE
+    ● Offline
+    ⚑ Campus Routing
+    Bacolod Main Campus
+    ◉
+    STARTING FROM
+    [field]
+    ◉
+    DESTINATION
+    [field]
+    ACCESSIBILITY FILTERS
+    Shortest
+    Covered Walkway Rain and intense sun protected
+    Avoid Stairs No stair climbing required
+    ➤ SUGGESTED CAMPUS PICKS
+    Tap a pick to set it as your destination.
+    Choose where you are starting from and where you are going.
+    Shortest path by Dijkstra's algorithm · runs offline
+== 48b.png
+    UNO-Where
+    UNO-R CAMPUS NAVIGATOR · SET ROUTE
+    ● Offline
+    ⚑ Campus Routing
+    Bacolod Main Campus
+    ◉
+    STARTING FROM
+    [field] Hogwarts
+    ◉
+    DESTINATION
+    [field] library
+    ACCESSIBILITY FILTERS
+    Shortest
+    Covered Walkway Rain and intense sun protected
+    Avoid Stairs No stair climbing required
+    ➤ SUGGESTED CAMPUS PICKS
+    Tap a pick to set it as your destination.
+    No campus building matches "Hogwarts". Check the spelling, or start typing and pick from the suggestions.
+    Shortest path by Dijkstra's algorithm · runs offline
+== 49a.png
+    UNO-Where
+    UNO-R CAMPUS NAVIGATOR · SET ROUTE
+    ● Offline
+    ⚑ Campus Routing
+    Bacolod Main Campus
+    ◉
+    STARTING FROM
+    [field] hall
+    ◉
+    DESTINATION
+    [field] library
+    ACCESSIBILITY FILTERS
+    Shortest
+    Covered Walkway Rain and intense sun protected
+    Avoid Stairs No stair climbing required
+    ➤ SUGGESTED CAMPUS PICKS
+    Tap a pick to set it as your destination.
+    "hall" matches 7 buildings. Pick one for your starting point: Fr. Mauricio Ferrero Hall, Our Lady of Consolation Hall, St. Augustine Hall, ....
+    Shortest path by Dijkstra's algorithm · runs offline
+== 49b.png
+    UNO-Where
+    UNO-R CAMPUS NAVIGATOR · SET ROUTE
+    ● Offline
+    ⚑ Campus Routing
+    Bacolod Main Campus
+    ◉
+    STARTING FROM
+    [field] library
+    ◉
+    DESTINATION
+    [field] 108
+    ACCESSIBILITY FILTERS
+    Shortest
+    Covered Walkway Rain and intense sun protected
+    Avoid Stairs No stair climbing required
+    ➤ SUGGESTED CAMPUS PICKS
+    Tap a pick to set it as your destination.
+    You are already at Fray Luis de Leon Library. Choose a different destination.
+    Shortest path by Dijkstra's algorithm · runs offline
+== 50.png
+    UNO-Where
+    DIRECTORY · A TO Z
+    ● Offline
+    ⌕
+    [field]
+    31 buildings, sorted A to Z (merge sort)
+    ●
+    Agriculture Building Academic Building
+    101
+    ●
+    Amphitheatre Event Venue
+    102
+    ●
+    Auditorium Event Venue
+    103
+    ●
+    Covered Court Sports Facility
+    104
+    ●
+    Earth Chapel Chapel and Religious Facility
+    105
+    ●
+    Engineering Laboratories Academic Building
+    106
+    ●
+    Fr. Mauricio Ferrero Hall Academic Building
+    107
+    ●
+    Fray Luis de Leon Library Academic Building
+    108
+    ●
+    Green Heart Heritage Park Park and Open Space
+    109
+    ●
+    Gymnasium Sports Facility
+    110
+    ●
+    Integrated School Building Academic Building
+    111
+    ●
+    Main Gate Gate
+    112
+    ●
+    Mini Gym Sports Facility
+    113
+    ●
+    OAR Convent Chapel and Religious Facility
+    114
+    ●
+    Olivia Yanson Building Academic Building
+    115
+    ●
+    Oratory of St. Nicholas of Tolentine Chapel and Religious Facility
+    116
+    ●
+    Our Lady of Consolation Hall Academic Building
+    117
+    ●
+    Park 1606 Park and Open Space
+    118
+    ●
+    Sports Office Office
+    119
+    ●
+    St. Augustine Hall Academic Building
+    120
+    ●
+    St. Ezekiel Moreno Hall Academic Building
+    121
+    ●
+    St. Joseph Hall Academic Building
+    122
+    ●
+    St. Rita of Casia Hall Academic Building
+    123
+    ●
+    St. Thomas of Villanueva Hall Academic Building
+    124
+    ●
+    Sta. Monica Retreat House Chapel and Religious Facility
+    125
+    ●
+    Tennis Court Sports Facility
+    126
+    ●
+    Track and Football Field Sports Facility
+    127
+    ●
+    University and Highschool Canteen Student Service
+    131
+    ●
+    University Park Park and Open Space
+    129
+    ●
+    University Pool Sports Facility
+    130
+    ●
+    UNORSSGO Office Office
+    128
+== 51a.png
+    UNO-Where
+    DIRECTORY · A TO Z
+    ● Offline
+    ⌕
+    [field] st
+    6 match(es) for "st" (binary search)
+    ●
+    St. Augustine Hall Academic Building
+    120
+    ●
+    St. Ezekiel Moreno Hall Academic Building
+    121
+    ●
+    St. Joseph Hall Academic Building
+    122
+    ●
+    St. Rita of Casia Hall Academic Building
+    123
+    ●
+    St. Thomas of Villanueva Hall Academic Building
+    124
+    ●
+    Sta. Monica Retreat House Chapel and Religious Facility
+    125
+== 51b.png
+    UNO-Where
+    DIRECTORY · A TO Z
+    ● Offline
+    ⌕
+    [field] st
+    6 match(es) for "st" (binary search)
+    ●
+    St. Augustine Hall Academic Building
+    120
+    ●
+    St. Ezekiel Moreno Hall Academic Building
+    121
+    ●
+    St. Joseph Hall Academic Building
+    122
+    ●
+    St. Rita of Casia Hall Academic Building
+    123
+    ●
+    St. Thomas of Villanueva Hall Academic Building
+    124
+    ●
+    Sta. Monica Retreat House Chapel and Religious Facility
+    125
+    St. Joseph Hall · code 122
+== 51c.png
+    UNO-Where
+    UNO-R CAMPUS NAVIGATOR · SET ROUTE
+    ● Offline
+    ⚑ Campus Routing
+    Bacolod Main Campus
+    ◉
+    STARTING FROM
+    [field]
+    ◉
+    DESTINATION
+    [field] St. Joseph Hall
+    ACCESSIBILITY FILTERS
+    Shortest
+    Covered Walkway Rain and intense sun protected
+    Avoid Stairs No stair climbing required
+    ➤ SUGGESTED CAMPUS PICKS
+    Tap a pick to set it as your destination.
+    Destination set to St. Joseph Hall.
+    Shortest path by Dijkstra's algorithm · runs offline
+== 52a.png
+    UNO-Where
+    MAP OVERVIEW
+    ● Offline
+    Tap a building node
+    Every dot is a campus building. A dashed ring marks a position estimated from the walking directions.
+== 52b.png
+    UNO-Where
+    MAP OVERVIEW
+    ● Offline
+    Tap a building node
+    Track and Football Field Sports Facility · code 127
+== 52c.png
+    UNO-Where
+    MAP OVERVIEW
+    ● Offline
+    Tap a building node
+    Track and Football Field Sports Facility · code 127
+== 53a.png
+    UNO-Where
+    MAP OVERVIEW
+    ● Offline
+    Tap a building node
+    Track and Football Field Sports Facility · code 127
+== 53b.png
+    UNO-Where
+    MAP OVERVIEW
+    ● Offline
+    Tap a building node
+    Track and Football Field Sports Facility · code 127
+== 54a.png
+    UNO-Where
+    RECENT SEARCHES
+    ● Offline
+    Most recent first · kept until the app is closed
+    St. Joseph Hall → Main Gate 232.72 m · Shortest · searched 1:08 AM
+    ›
+    Main Gate → St. Joseph Hall 232.72 m · Shortest · searched 1:08 AM
+    ›
+== 54b.png
+    UNO-Where
+    SEARCH RESULTS · ROUTE MAP
+    ● Offline
+    ✔ SHORTEST CAMPUS ROUTE
+    ⏱ 3 min
+    Main Gate → St. Joseph Hall
+    Arrive 1:12 AM (232.72 m)
+    4 walkway(s)
+    3 building(s) passed
+    1 stair walkway(s)
+    233 m covered
+    TURN-BY-TURN DIRECTIONS
+    1
+    From Main Gate to St. Augustine Hall (39.21 m): Walk straight, then you will arrive at St. Augustine Hall. 39.21 m · 39.21 m so far
+    2
+    From St. Augustine Hall to Auditorium (100.64 m): From St. Augustine Hall, turn left, then use the stairs on your right; walk straight and you will arrive at the Auditorium. 100.64 m · 139.85 m so far
+    3
+    From Auditorium to St. Ezekiel Moreno Hall (53.47 m): Walk straight ahead. 53.47 m · 193.32 m so far
+    4
+    From St. Ezekiel Moreno Hall to St. Joseph Hall (39.40 m): Walk straight ahead. 39.40 m · 232.72 m so far
+    5
+    You have arrived at St. Joseph Hall.
+== 54c.png
+    UNO-Where
+    RECENT SEARCHES
+    ● Offline
+    Most recent first · kept until the app is closed
+    No recent searches yet. Routes you search for will appear here.
+== 55a.png
+    UNO-Where
+    SEARCH RESULTS · ROUTE MAP
+    ● Offline
+    ✔ STAIR-FREE ROUTE
+    ⏱ 9 min
+    Gymnasium → Sta. Monica Retreat House
+    Arrive 1:18 AM (687.47 m)
+    12 walkway(s)
+    11 building(s) passed
+    No stairs
+    473 m covered
+    It is 150.82 m longer than the shortest route (536.65 m).
+    TURN-BY-TURN DIRECTIONS
+    1
+    From Gymnasium to Amphitheatre (188.42 m): From the Gymnasium, walk straight ahead along the covered path and you will arrive at the Amphitheatre. 188.42 m · 188.42 m so far
+    2
+    From Amphitheatre to OAR Convent (45.00 m): From the Amphitheatre, follow the covered walkway to the OAR Convent. 45.00 m · 233.42 m so far
+    3
+    From OAR Convent to Auditorium (60.60 m): From the OAR Convent, walk away from the Amphitheatre and you will arrive at the Auditorium. 60.60 m · 294.02 m so far
+    4
+    From Auditorium to St. Ezekiel Moreno Hall (53.47 m): Walk straight ahead. 53.47 m · 347.49 m so far
+    5
+    From St. Ezekiel Moreno Hall to St. Joseph Hall (39.40 m): Walk straight ahead. 39.40 m · 386.89 m so far
+    6
+    From St. Joseph Hall to Engineering Laboratories (24.20 m): Walk straight ahead. 24.20 m · 411.09 m so far
+    7
+    From Engineering Laboratories to Park 1606 (50.00 m): From the Engineering Laboratories, walk across to Park 1606. 50.00 m · 461.09 m so far
+    8
+    From Park 1606 to Track and Football Field (57.68 m): From Park 1606, walk toward the Track and Football Field, which you can see from the park. 57.68 m · 518.77 m so far
+    9
+    From Track and Football Field to University and Highschool Canteen (46.51 m): Walk straight ahead. 46.51 m · 565.28 m so far
+    10
+    From University and Highschool Canteen to St. Rita of Casia Hall (70.23 m): Walk through the canteen and you will arrive at SRC (the Senior High School building). 70.23 m · 635.51 m so far
+    11
+    From St. Rita of Casia Hall to Olivia Yanson Building (30.23 m): Walk straight ahead. 30.23 m · 665.74 m so far
+    12
+    From Olivia Yanson Building to Sta. Monica Retreat House (21.73 m): Walk straight ahead. 21.73 m · 687.47 m so far
+    13
+    You have arrived at Sta. Monica Retreat House.
+== 55b.png
+    UNO-Where
+    SEARCH RESULTS · ROUTE MAP
+    ● Offline
+    ✔ COVERED-WALKWAY ROUTE
+    ⏱ 5 min
+    Auditorium → Gymnasium
+    Arrive 1:14 AM (386.91 m)
+    3 walkway(s)
+    2 building(s) passed
+    2 stair walkway(s)
+    387 m covered
+    It is 92.89 m longer than the shortest route (294.02 m).
+    TURN-BY-TURN DIRECTIONS
+    1
+    From Auditorium to St. Augustine Hall (100.64 m): From the Auditorium, walk straight back to the stairs, use the stairs, then turn right and you will arrive at St. Augustine Hall. 100.64 m · 100.64 m so far
+    2
+    From St. Augustine Hall to Amphitheatre (97.85 m): Turn left, then walk straight ahead; after the covered path is the Amphitheatre. 97.85 m · 198.49 m so far
+    3
+    From Amphitheatre to Gymnasium (188.42 m): As you enter the Amphitheatre you will see the Gymnasium; just walk straight ahead along the covered path. 188.42 m · 386.91 m so far
+    4
+    You have arrived at Gymnasium.
+== 55c.png
+    UNO-Where
+    SEARCH RESULTS · ROUTE MAP
+    ● Offline
+    ✔ LEAST EXPOSED ROUTE
+    ⏱ 8 min
+    Gymnasium → Tennis Court
+    Arrive 1:17 AM (604.67 m)
+    8 walkway(s)
+    7 building(s) passed
+    2 stair walkway(s)
+    554 m covered
+    No fully covered route exists, so this route keeps you under a roof for 554.32 m of 604.67 m. It is 92.89 m longer than the shortest route (511.78 m).
+    TURN-BY-TURN DIRECTIONS
+    1
+    From Gymnasium to Amphitheatre (188.42 m): From the Gymnasium, walk straight ahead along the covered path and you will arrive at the Amphitheatre. 188.42 m · 188.42 m so far
+    2
+    From Amphitheatre to St. Augustine Hall (97.85 m): From the Amphitheatre, walk straight ahead along the covered path, then turn right to arrive at St. Augustine Hall. 97.85 m · 286.27 m so far
+    3
+    From St. Augustine Hall to Auditorium (100.64 m): From St. Augustine Hall, turn left, then use the stairs on your right; walk straight and you will arrive at the Auditorium. 100.64 m · 386.91 m so far
+    4
+    From Auditorium to St. Ezekiel Moreno Hall (53.47 m): Walk straight ahead. 53.47 m · 440.38 m so far
+    5
+    From St. Ezekiel Moreno Hall to St. Joseph Hall (39.40 m): Walk straight ahead. 39.40 m · 479.78 m so far
+    6
+    From St. Joseph Hall to Engineering Laboratories (24.20 m): Walk straight ahead. 24.20 m · 503.98 m so far
+    7
+    From Engineering Laboratories to Sports Office (50.34 m): After you walk through the Engineering Laboratories, you can see the Sports Office on your left. 50.34 m · 554.32 m so far
+    8
+    From Sports Office to Tennis Court (50.35 m): Walk straight ahead. 50.35 m · 604.67 m so far
+    9
+    You have arrived at Tennis Court.
+== 55d.png
+    UNO-Where
+    UNO-R CAMPUS NAVIGATOR · SET ROUTE
+    ● Offline
+    ⚑ Campus Routing
+    Bacolod Main Campus
+    ◉
+    STARTING FROM
+    [field] Main Gate
+    ◉
+    DESTINATION
+    [field] Fray Luis de Leon Library
+    ACCESSIBILITY FILTERS
+    Stair-free
+    Covered Walkway Rain and intense sun protected
+    Avoid Stairs No stair climbing required
+    ➤ SUGGESTED CAMPUS PICKS
+    Tap a pick to set it as your destination.
+    No stair-free route connects Main Gate and Fray Luis de Leon Library: every route in the campus data uses stairs. Turn off Avoid Stairs to see the shortest route.
+    Stair-free route by Dijkstra's algorithm with edge filtering · offline
+== paper23.png
+    UNO-Where
+    UNO-R CAMPUS NAVIGATOR · SET ROUTE
+    ● Offline
+    ⚑ Campus Routing
+    Bacolod Main Campus
+    ◉
+    STARTING FROM
+    [field] m
+    ◉
+    DESTINATION
+    [field] University and Highschool Canteen
+    ACCESSIBILITY FILTERS
+    Shortest
+    Covered Walkway Rain and intense sun protected
+    Avoid Stairs No stair climbing required
+    ➤ SUGGESTED CAMPUS PICKS
+    Tap a pick to set it as your destination.
+    "m" matches 5 buildings. Pick one for your starting point: Main Gate, Mini Gym, Sta. Monica Retreat House, ....
+    Shortest path by Dijkstra's algorithm · runs offline
+== paper24.png
+    UNO-Where
+    UNO-R CAMPUS NAVIGATOR · SET ROUTE
+    ● Offline
+    ⚑ Campus Routing
+    Bacolod Main Campus
+    ◉
+    STARTING FROM
+    [field] main
+    ◉
+    DESTINATION
+    [field] University and Highschool Canteen
+    ACCESSIBILITY FILTERS
+    Shortest
+    Covered Walkway Rain and intense sun protected
+    Avoid Stairs No stair climbing required
+    ➤ SUGGESTED CAMPUS PICKS
+    Tap a pick to set it as your destination.
+    "m" matches 5 buildings. Pick one for your starting point: Main Gate, Mini Gym, Sta. Monica Retreat House, ....
+    Shortest path by Dijkstra's algorithm · runs offline
+== paper26.png
+    UNO-Where
+    RECENT SEARCHES
+    ● Offline
+    Most recent first · kept until the app is closed
+    Gymnasium → Tennis Court 604.67 m · Covered walkway · searched 1:10 AM
+    ›
+    Auditorium → Gymnasium 386.91 m · Covered walkway · searched 1:09 AM
+    ›
+    Gymnasium → Sta. Monica Retreat House 687.47 m · Stair-free · searched 1:09 AM
+    ›

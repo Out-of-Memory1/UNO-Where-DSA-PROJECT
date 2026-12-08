@@ -1,0 +1,44 @@
+# UNO-Where building-to-building dataset - locations
+# Source: locationsfinal.csv (building code = Location_ID, building name = Location_Name).
+# x and y are map coordinates in pixels of the UNO-R Locator Map used as the
+# visual reference (y grows downward). They are used ONLY to draw the map;
+# every route distance comes from paths.csv.
+# position_source: LABELLED = the building is labelled on the reference map;
+# ESTIMATED = not labelled on the reference map, placed from
+# the direction text in paths.csv (please verify on site).
+# Positions of 11 buildings (102, 104, 108, 112, 116, 117, 118, 123, 124, 126, 130)
+# were plotted by the group on the Locator Map on December 9, 2026; the three of
+# them that were ESTIMATED (123, 124, 130) are now LABELLED.
+# The building type is NOT stored here: BuildingClassifier derives it from the name.
+# columns: building_code,building_name,x,y,position_source
+101,Agriculture Building,450,760,LABELLED
+102,Amphitheatre,593,1543,LABELLED
+103,Auditorium,765,1405,LABELLED
+104,Covered Court,771,952,LABELLED
+105,Earth Chapel,700,795,LABELLED
+106,Engineering Laboratories,735,1125,LABELLED
+107,Fr. Mauricio Ferrero Hall,680,1370,ESTIMATED
+108,Fray Luis de Leon Library,1089,1459,LABELLED
+109,Green Heart Heritage Park,698,862,LABELLED
+110,Gymnasium,470,1680,LABELLED
+111,Integrated School Building,805,612,LABELLED
+112,Main Gate,930,1639,LABELLED
+113,Mini Gym,617,1095,LABELLED
+114,OAR Convent,620,1466,LABELLED
+115,Olivia Yanson Building,1150,1205,ESTIMATED
+116,Oratory of St. Nicholas of Tolentine,1163,1548,LABELLED
+117,Our Lady of Consolation Hall,940,1315,LABELLED
+118,Park 1606,917,1217,LABELLED
+119,Sports Office,637,1122,ESTIMATED
+120,St. Augustine Hall,935,1542,LABELLED
+121,St. Ezekiel Moreno Hall,762,1300,LABELLED
+122,St. Joseph Hall,700,1240,LABELLED
+123,St. Rita of Casia Hall,1143,1296,LABELLED
+124,St. Thomas of Villanueva Hall,935,1392,LABELLED
+125,Sta. Monica Retreat House,1100,790,LABELLED
+126,Tennis Court,776,1052,LABELLED
+127,Track and Football Field,925,935,LABELLED
+128,UNORSSGO Office,868,1432,ESTIMATED
+129,University Park,935,1440,ESTIMATED
+130,University Pool,627,1028,LABELLED
+131,University and Highschool Canteen,1015,1225,LABELLED
