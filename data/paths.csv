@@ -27,7 +27,7 @@ St. Ezekiel Moreno Hall,St. Joseph Hall,39.40,Walk straight ahead.,Walk straight
 St. Joseph Hall,Fr. Mauricio Ferrero Hall,20.50,Walk straight ahead.,Walk straight ahead.,false,false
 St. Joseph Hall,Engineering Laboratories,24.20,Walk straight ahead.,Walk straight ahead.,false,true
 # Wording revised (December 2026): the original text began "If you are at the gym, get out of the tennis court". Confirm on site.
-Mini Gym,Sports Office,62.12,"From the Mini Gym, head out toward the Tennis Court, then turn right; you can see the Sports Office beside the pool area.","From the Sports Office beside the pool area, turn left and head toward the Tennis Court to reach the Mini Gym.",false,true
+Mini Gym,Sports Office,62.12,"From the Mini Gym, head out toward the Tennis Court, then turn left; you can see the Sports Office beside the pool area.","From the Sports Office beside the pool area, walk back to the path, turn right, and head away from the Tennis Court to reach the Mini Gym.",false,true
 Sports Office,Tennis Court,50.35,Walk straight ahead.,Walk straight ahead.,false,false
 Tennis Court,Covered Court,18.75,Walk straight ahead.,Walk straight ahead.,true,false
 Sports Office,University Pool,10.50,Walk straight ahead.,Walk straight ahead.,false,true
@@ -42,10 +42,10 @@ St. Thomas of Villanueva Hall,Our Lady of Consolation Hall,36.85,Walk straight a
 Our Lady of Consolation Hall,University and Highschool Canteen,38.06,"From Our Lady of Consolation Hall, walk straight ahead and you will arrive at the University and Highschool Canteen.","From the Canteen, walk straight ahead and you will arrive at Our Lady of Consolation Hall.",true,true
 University and Highschool Canteen,Track and Football Field,46.51,Walk straight ahead.,Walk straight ahead.,false,false
 Track and Football Field,Park 1606,57.68,"From the Track and Football Field, you can see Park 1606 in front of the Engineering building.","From Park 1606, walk toward the Track and Football Field, which you can see from the park.",false,false
-University and Highschool Canteen,St. Rita of Casia Hall,70.23,Walk through the canteen and you will arrive at SRC (the Senior High School building).,"From SRC (the Senior High School building), walk through the canteen and you will arrive at the University and Highschool Canteen.",false,true
+University and Highschool Canteen,St. Rita of Casia Hall,70.23,Walk through the canteen and you will arrive at SRC (the Senior High School building).,"From SRC (the Senior High School building), walk straight back toward the canteen and you will arrive at the University and Highschool Canteen.",false,true
 St. Rita of Casia Hall,Olivia Yanson Building,30.23,Walk straight ahead.,Walk straight ahead.,false,true
 Olivia Yanson Building,Sta. Monica Retreat House,21.73,Walk straight ahead.,Walk straight ahead.,false,true
-Engineering Laboratories,Sports Office,50.34,"After you walk through the Engineering Laboratories, you can see the Sports Office on your left.","From the Sports Office, walk back toward the Engineering Laboratories and through the building.",false,true
+Engineering Laboratories,Sports Office,50.34,"After you walk through the Engineering Laboratories, you can see the Sports Office on your right.","From the Sports Office, walk back toward the Engineering Laboratories and through the building.",false,true
 # Alternate walkway added in December 2026; identified on Google Maps satellite imagery.
 Amphitheatre,OAR Convent,45.00,"From the Amphitheatre, follow the covered walkway to the OAR Convent.","From the OAR Convent, follow the covered walkway to the Amphitheatre.",false,true
 # Alternate walkway added in December 2026; identified on Google Maps satellite imagery.
