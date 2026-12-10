@@ -354,6 +354,39 @@ public final class TestRunner {
         check("an isolated building is reported UNREACHABLE",
                 isolated.outcome() == PathSearchOutcome.UNREACHABLE && isolated.route() == null);
         check("early exit stops before settling every vertex", best.settledVertices() < graph.getBuildingCount());
+        CampusGraph direct = verificationGraph();
+        direct.addEdge(0, 2, 15, "S to D", "D to S");
+        PathSearchResult fewerWalkways = new DijkstraPathfinder(direct).findRoute(0, 2);
+        check("a 15 m route with one walkway loses to the 10 m route with two walkways",
+                fewerWalkways.route().getTotalDistanceMeters() == 10.0 && fewerWalkways.route().getSegments().size() == 2);
+        // Equal-cost routes: A --5-- B --5-- D and A --4-- C --6-- D are both 10 m.
+        CampusGraph tie = new CampusGraph();
+        tie.addBuilding("A", "Alpha", BuildingType.GATE, 0, 0, false);
+        tie.addBuilding("B", "Bravo", BuildingType.ACADEMIC, 5, 5, false);
+        tie.addBuilding("C", "Charlie", BuildingType.ACADEMIC, 5, -5, false);
+        tie.addBuilding("D", "Delta", BuildingType.ACADEMIC, 10, 0, false);
+        tie.addEdge(0, 1, 5, "A to B", "B to A");
+        tie.addEdge(1, 3, 5, "B to D", "D to B");
+        tie.addEdge(0, 2, 4, "A to C", "C to A");
+        tie.addEdge(2, 3, 6, "C to D", "D to C");
+        DijkstraPathfinder tieFinder = new DijkstraPathfinder(tie);
+        Route firstTie = tieFinder.findRoute(0, 3).route();
+        String middle = firstTie.getStops().get(1).code();
+        check("with two equal 10 m routes, a 10 m route through B or C is returned",
+                firstTie.getTotalDistanceMeters() == 10.0 && firstTie.getStops().size() == 3
+                && (middle.equals("B") || middle.equals("C")));
+        check("repeating the search with equal routes returns the same route",
+                tieFinder.findRoute(0, 3).route().getStops().get(1).code().equals(middle));
+        // A campus with a single walkway.
+        CampusGraph single = new CampusGraph();
+        single.addBuilding("X", "Xavier Hall", BuildingType.ACADEMIC, 0, 0, false);
+        single.addBuilding("Y", "Yuchengco Hall", BuildingType.ACADEMIC, 10, 0, false);
+        single.addEdge(0, 1, 12.5, "X to Y", "Y to X");
+        PathSearchResult one = new DijkstraPathfinder(single).findRoute(0, 1);
+        PathSearchResult oneBack = new DijkstraPathfinder(single).findRoute(1, 0);
+        check("a graph with one walkway gives a one-walkway route in both directions",
+                one.isFound() && one.route().getSegments().size() == 1 && one.route().getTotalDistanceMeters() == 12.5
+                && oneBack.isFound() && oneBack.route().getStart().code().equals("Y"));
         graph.addEdge(0, 2, 7, "S to D", "D to S");
         check("a new shorter walkway changes the answer",
                 new DijkstraPathfinder(graph).findRoute(0, 2).route().getTotalDistanceMeters() == 7.0);
