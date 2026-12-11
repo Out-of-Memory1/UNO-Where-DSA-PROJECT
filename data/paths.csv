@@ -1,16 +1,19 @@
+
 # UNO-Where campus dataset - walkways
 # Source: pathsfinal.csv. Each row is ONE undirected walkway between two buildings.
-# distance_meters  : measured walking distance in metres ("39.21" or "39.21 m").
+# distance_meters  : walking distance in metres, measured with the Google Maps Measure distance tool ("39.21" or "39.21 m").
 # direction        : the walk described Source -> Target.
 # reverse_direction: the same walk described Target -> Source.
 # has_stairs       : true if any part of the walkway needs stair climbing, else false.
 # is_covered       : true if the whole walkway is under a roof, else false.
 #
-# STATUS (December 8, 2026): the has_stairs and is_covered values, and the two alternate
-#   walkways Amphitheatre - OAR Convent and Park 1606 - Engineering Laboratories, were
-#   recorded by the group from Google Maps satellite imagery (a remote survey, chosen
-#   because of time constraints), not on site. Short steps, ramps, and roofs hidden by
-#   trees or larger buildings may be missed; verify on the ground when possible.
+# STATUS (December 10, 2026): the distances were measured by J. Puertollano with the Google
+#   Maps Measure distance tool on October 27, 2026, and have not been measured on the ground.
+#   The has_stairs and is_covered values, and the two alternate walkways Amphitheatre - OAR
+#   Convent and Park 1606 - Engineering Laboratories, were recorded by the group from its
+#   members' first-hand knowledge of the campus and confirmed on December 10, 2026.
+
+
 #   After any change, regenerate test/regression_baseline.csv.
 #
 # columns: source_building,target_building,distance_meters,direction,reverse_direction,has_stairs,is_covered
@@ -46,7 +49,7 @@ University and Highschool Canteen,St. Rita of Casia Hall,70.23,Walk through the 
 St. Rita of Casia Hall,Olivia Yanson Building,30.23,Walk straight ahead.,Walk straight ahead.,false,true
 Olivia Yanson Building,Sta. Monica Retreat House,21.73,Walk straight ahead.,Walk straight ahead.,false,true
 Engineering Laboratories,Sports Office,50.34,"After you walk through the Engineering Laboratories, you can see the Sports Office on your right.","From the Sports Office, walk back toward the Engineering Laboratories and through the building.",false,true
-# Alternate walkway added in December 2026; identified on Google Maps satellite imagery.
+# Alternate walkway added by the group in December 2026; distance measured on Google Maps.
 Amphitheatre,OAR Convent,45.00,"From the Amphitheatre, follow the covered walkway to the OAR Convent.","From the OAR Convent, follow the covered walkway to the Amphitheatre.",false,true
-# Alternate walkway added in December 2026; identified on Google Maps satellite imagery.
+# Alternate walkway added by the group in December 2026; distance measured on Google Maps.
 Park 1606,Engineering Laboratories,50.00,"From Park 1606, walk across to the Engineering Laboratories in front of the park.","From the Engineering Laboratories, walk across to Park 1606.",false,false
