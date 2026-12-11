@@ -1,0 +1,304 @@
+Compiling...
+==============================================================
+ UNO-Where automated tests (building-to-building, with route preferences)
+ Java 21.0.13.1 on Linux
+==============================================================
+
+-- TC-01 [Correctness] Binary min-heap priority queue
+ PASS a new heap is empty
+ PASS size follows inserts
+ PASS contains reports membership
+ PASS keyOf returns the stored key
+ PASS extractMin returns the smallest key first
+ PASS extractMin returns the next smallest
+ PASS decreaseKey moves a vertex to the top
+ PASS the last vertex comes out
+ PASS the heap is empty again
+ PASS extractMin on an empty heap is refused
+ PASS inserting the same vertex twice is refused
+ PASS decreaseKey cannot raise a key
+ PASS a NaN key is refused
+ PASS 2,000 random keys are extracted in ascending order
+
+-- TC-02 [Correctness] Stack (LIFO)
+ PASS a new stack is empty
+ PASS peek shows the newest item
+ PASS items are popped in reverse order
+ PASS size is correct after pops
+ PASS the stack is empty after popping everything
+ PASS popping an empty stack is refused
+ PASS peeking into an empty stack is refused
+
+-- TC-03 [Correctness] Prefix tree (trie)
+ PASS a prefix finds the right entry
+ PASS a shared prefix finds both entries
+ PASS search is case-insensitive
+ PASS an entry indexed twice appears once
+ PASS an unknown prefix returns nothing
+ PASS an empty prefix returns nothing
+ PASS a null prefix returns nothing
+ PASS the limit is respected
+ PASS exact lookup works
+ PASS exact lookup rejects a partial key
+ PASS extra whitespace is normalised
+ PASS a negative entry id is refused
+
+-- TC-04 [Correctness] Merge sort (alphabetical directory)
+ PASS an empty list stays empty
+ PASS a single element is unchanged
+ PASS a reversed list is sorted
+ PASS an already sorted list stays sorted
+ PASS the input list is not modified
+ PASS the sort is stable for equal keys
+ PASS 1,000 random values match the library sort
+ PASS a null list is refused
+ PASS a list containing null is refused
+
+-- TC-05 [Correctness] Binary search (directory look-up)
+ PASS an existing name is found
+ PASS search ignores case and outer spaces
+ PASS a missing name returns -1
+ PASS the first element is found
+ PASS the last element is found
+ PASS prefix 'st' covers the three St./Sta. names
+ PASS prefix 'm' covers Main Gate and Mini Gym
+ PASS an unmatched prefix gives an empty range
+ PASS a blank prefix matches nothing
+ PASS an empty list returns -1
+ PASS a null target returns -1
+
+-- TC-06 [Correctness] Weighted undirected graph (adjacency list)
+ PASS ids are handed out in order
+ PASS code lookup ignores case and spaces
+ PASS name lookup ignores case
+ PASS an unknown code returns -1
+ PASS both endpoints see the walkway
+ PASS the same Edge object is shared by both endpoints
+ PASS each walkway is counted once
+ PASS a shorter duplicate replaces the original
+ PASS a longer duplicate is ignored
+ PASS otherEnd crosses the walkway from either side
+ PASS a duplicate building code is refused
+ PASS a duplicate building name is refused
+ PASS a walkway to itself is refused
+ PASS a negative distance is refused
+ PASS a zero distance is refused
+ PASS an out-of-range vertex is refused
+ PASS an empty building name is refused
+ PASS Edge records cannot be built with equal endpoints
+ PASS an Edge stores its stair and covered attributes
+ PASS a longer stair-free walkway between the same buildings is kept as an alternative
+ PASS a walkway that is longer and no more accessible is ignored
+ PASS findEdge returns the shortest of parallel walkways
+
+-- TC-07 [Correctness] Dijkstra's algorithm with min-heap
+ PASS a route is found
+ PASS the 10 m route through T is chosen over 20 m and 80 m
+ PASS the route has three stops in start-to-destination order
+ PASS the reverse search returns the same distance
+ PASS the same start and destination give a zero-length route
+ PASS an isolated building is reported UNREACHABLE
+ PASS early exit stops before settling every vertex
+ PASS a 15 m route with one walkway loses to the 10 m route with two walkways
+ PASS with two equal 10 m routes, a 10 m route through B or C is returned
+ PASS repeating the search with equal routes returns the same route
+ PASS a graph with one walkway gives a one-walkway route in both directions
+ PASS a new shorter walkway changes the answer
+ PASS a negative vertex id is refused
+ PASS an out-of-range vertex id is refused
+ PASS a pathfinder needs a graph
+
+-- TC-08 [Correctness] Automatic building classification
+ PASS 23 of 23 sample names are classified as expected
+ PASS 'park' does not match inside 'parking'
+ PASS an unrecognised name defaults to ACADEMIC
+ PASS classification ignores case
+ PASS a blank name cannot be classified
+
+-- TC-09 [Correctness] Turn-by-turn directions and ETA
+ PASS one step per walkway plus an arrival step
+ PASS walking source -> target uses the forward text
+ PASS walking target -> source uses the reverse text
+ PASS each step names its landmark building
+ PASS step numbers run 1, 2, 3
+ PASS the last step announces arrival
+ PASS the cumulative distance ends at the route total
+ PASS a zero-length route still gives one readable line
+ PASS a missing direction text falls back to a generic instruction
+ PASS directions for a null route are refused
+ PASS 130 m at 1.30 m/s takes 100 seconds
+ PASS zero distance takes zero time
+ PASS a route's ETA equals distance / walking speed
+ PASS arrival time is departure + ETA
+ PASS a negative distance is refused
+ PASS a route with mismatched stops and walkways is refused
+
+-- TC-10 [Correctness] Search history on a stack
+ PASS a new history is empty
+ PASS the newest search is listed first
+ PASS viewing the history does not erase it
+ PASS the oldest search is dropped at capacity
+ PASS repeating a trip moves it to the top without duplicating it
+ PASS clear empties the history
+ PASS a null entry is refused
+ PASS a capacity below 1 is refused
+
+-- TC-11 [Invalid input] Route request validation
+ PASS two blank fields are rejected with a message
+ PASS a blank start is rejected
+ PASS a blank destination is rejected
+ PASS an unknown building is rejected and named in the message
+ PASS ambiguous text lists the candidates
+ PASS the same start and destination is explained, not routed
+ PASS planRouteBetween with null entries is rejected
+ PASS a failed request is not added to the history
+ PASS a building code works like a name
+ PASS case and extra spaces are tolerated
+ PASS a unique prefix is accepted
+ PASS autocomplete on blank or null text returns nothing
+ PASS a directory search with no match returns an empty list
+ PASS replaying a null history entry is rejected
+ PASS a controller without data is refused
+
+-- TC-12 [Invalid input] Invalid and incomplete data files
+ PASS a small valid data set loads
+ PASS a distance written as '10.5 m' is accepted
+ PASS has_stairs and is_covered are read from the file
+ PASS true/false, yes/no and 1/0 are accepted in any letter case
+ PASS rejects a has_stairs value that is not true or false with a clear message
+ PASS rejects an empty is_covered cell with a clear message
+ PASS rejects an old five-column walkway row without the stair and covered columns with a clear message
+ PASS a walkway can name a building by code
+ PASS rejects a missing data folder with a clear message
+ PASS rejects an unknown building in paths.csv with a clear message
+ PASS rejects a non-numeric distance with a clear message
+ PASS rejects a negative distance with a clear message
+ PASS rejects a row with too few columns with a clear message
+ PASS rejects a duplicate building code with a clear message
+ PASS rejects a duplicate building name with a clear message
+ PASS rejects an invalid position_source with a clear message
+ PASS rejects a non-numeric coordinate with a clear message
+ PASS rejects an empty locations file with a clear message
+ PASS rejects a malformed map shape with a clear message
+ PASS a walkway to itself becomes a warning
+ PASS a longer duplicate walkway becomes a warning
+ PASS a building without walkways becomes a warning
+ PASS missing direction text becomes a warning
+ PASS a missing map layout file becomes a warning
+
+-- TC-13 [Boundary] Boundary values and limits
+ PASS the minimum distance 0.5 m is accepted
+ PASS rejects 0.49 m (just below the minimum) with a clear message
+ PASS the maximum distance 5,000 m is accepted
+ PASS rejects 5,000.01 m (just above the maximum) with a clear message
+ PASS a heap of capacity 0 is valid and empty
+ PASS the stack grows past its default capacity of 16
+ PASS exactly MAX_HISTORY (10) searches are all kept
+ PASS the 11th search pushes out the oldest
+ PASS suggestions never exceed MAX_SUGGESTIONS (8)
+ PASS a one-letter prefix already returns suggestions
+ PASS the longest shortest route is 645.52 m over 12 walkways
+ PASS the shortest walkway (10.00 m) is a one-step route
+ PASS binary search finds the first directory entry
+ PASS binary search finds the last directory entry
+ PASS a leaf building (one walkway) is routable
+
+-- TC-14 [Integration] Loading the UNO-R building data set
+ PASS 31 buildings are loaded
+ PASS 32 walkways are loaded (30 original + 2 alternates found on satellite imagery)
+ PASS the data loads without warnings
+ PASS building codes 101 to 131 are all present
+ PASS 5 map positions are flagged as estimated
+ PASS the map layout shapes are loaded
+ PASS every building is reachable from the Main Gate
+ PASS the network has alternate routes (connected and E > V - 1)
+ PASS 8 walkways have stairs and 22 are covered (survey from satellite imagery)
+ PASS every walkway has forward and reverse direction text
+ PASS the directory lists all 31 buildings A to Z
+ PASS the search index holds one entry per building
+
+-- TC-15 [Integration] End-to-end user flows through the controller
+ PASS Main Gate -> Library succeeds
+ PASS its distance is 39.21 + 83.43 = 122.64 m
+ PASS it passes through St. Augustine Hall
+ PASS its directions use the surveyed instructions
+ PASS the reverse trip uses the reverse direction text
+ PASS the successful searches are on the history stack, newest first
+ PASS a history entry can be replayed
+ PASS a directory pick can be used as a route endpoint
+ PASS the trie suggests the library for 'lib'
+ PASS a suggestion resolves to a routable entry
+
+-- TC-16 [Regression] 930 pairs x 4 preferences against the baseline
+ PASS the regression baseline file exists
+ PASS all 3,720 pair-and-preference rows were compared (3720)
+ PASS every outcome (FOUND, FOUND_WITH_FALLBACK, UNREACHABLE) matches
+ PASS every distance matches the independent baseline
+ PASS every walkway count matches the baseline
+ PASS every route is a connected chain of walkways
+ PASS no stair-free route uses stairs and no strict covered route is exposed
+ PASS A -> B and B -> A agree under every preference
+ PASS 25 repeated queries give the same answer
+
+-- TC-17 [Performance] Initial performance measurements
+ PASS loading and validating the data takes under 1 s (9.86 ms)
+ PASS 930 campus routes in 2.86 ms (3.1 microseconds per route)
+ PASS 3,720 routes under the 4 preferences in 8.15 ms (2.2 microseconds each)
+ PASS one autocomplete keystroke takes 51.2 microseconds on average
+ PASS merge sort of 10,000 values takes 7.37 ms
+ PASS a 1,600-building, 3,120-walkway grid is routed correctly in 0.46 ms
+
+-- TC-18 [Correctness] Multi-criteria Dijkstra (stairs and covered)
+ PASS Shortest takes the 10 m walkway even though it has stairs
+ PASS findRoute without a preference is the Shortest search
+ PASS Avoid Stairs skips the stair walkway and takes the 16 m route through A
+ PASS Covered takes the 30 m fully covered route through B
+ PASS both switches on give the covered, stair-free route through B
+ PASS a building reachable only by stairs is UNREACHABLE when avoiding stairs
+ PASS Avoid Stairs has no fallback, even with Covered also on
+ PASS with no fully covered route, Covered falls back (FOUND_WITH_FALLBACK)
+ PASS the fallback route is the least exposed one: 50 m with 30 m covered, not the 30 m shortest
+ PASS the fallback counts the vertices settled by both passes
+ PASS the result remembers the preference it applied
+ PASS same start and destination is a zero-length route under any preference
+ PASS filtering never changes the graph (no filtered copy is built)
+ PASS the switches map to the four preferences
+ PASS the uncovered penalty is at least 1, so every cost stays positive
+
+-- TC-19 [Integration] Route preferences on the UNO-R data set
+ PASS Gymnasium -> Sta. Monica: the shortest route is 536.65 m and uses 4 stair walkways
+ PASS the stair-free route is 687.47 m through the Engineering Laboratories and Park 1606
+ PASS its notice says how much longer it is than the shortest route
+ PASS Auditorium -> Gymnasium: a fully covered route of 386.91 m through St. Augustine Hall
+ PASS Gymnasium -> Tennis Court falls back to the least exposed route (50.35 m uncovered instead of 110.95 m)
+ PASS Main Gate -> Auditorium (139.85 m) is already fully covered
+ PASS Main Gate -> Library has no stair-free route and the message says what to do
+ PASS a request that fails under a filter is not added to the history
+ PASS from the Main Gate only St. Augustine Hall is reachable without stairs
+ PASS the history keeps the preference and lists the same trip once per preference
+ PASS replaying a stair-free search gives the stair-free route again
+
+--------------------------------------------------------------
+ Summary by test case
+ TC-01  Binary min-heap priority queue                    14/14  PASS
+ TC-02  Stack (LIFO)                                       7/7   PASS
+ TC-03  Prefix tree (trie)                                12/12  PASS
+ TC-04  Merge sort (alphabetical directory)                9/9   PASS
+ TC-05  Binary search (directory look-up)                 11/11  PASS
+ TC-06  Weighted undirected graph (adjacency list)        22/22  PASS
+ TC-07  Dijkstra's algorithm with min-heap                15/15  PASS
+ TC-08  Automatic building classification                  5/5   PASS
+ TC-09  Turn-by-turn directions and ETA                   16/16  PASS
+ TC-10  Search history on a stack                          8/8   PASS
+ TC-11  Route request validation                          15/15  PASS
+ TC-12  Invalid and incomplete data files                 24/24  PASS
+ TC-13  Boundary values and limits                        15/15  PASS
+ TC-14  Loading the UNO-R building data set               12/12  PASS
+ TC-15  End-to-end user flows through the controller      10/10  PASS
+ TC-16  930 pairs x 4 preferences against the baseline     9/9   PASS
+ TC-17  Initial performance measurements                   6/6   PASS
+ TC-18  Multi-criteria Dijkstra (stairs and covered)      15/15  PASS
+ TC-19  Route preferences on the UNO-R data set           11/11  PASS
+--------------------------------------------------------------
+ checks passed: 236 failed: 0
+==============================================================
