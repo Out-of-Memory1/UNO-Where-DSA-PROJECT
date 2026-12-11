@@ -15,11 +15,11 @@ of four route preferences chosen with two switches on the Routes screen:
 It then shows the exact distance, how much of it is covered, whether it has
 stairs, an estimated walking time and turn-by-turn directions.
 
-Data set: 31 buildings and 32 walkways (30 from the group's walking survey and
-2 alternate walkways). Because of time constraints, the `has_stairs` and
-`is_covered` values and the 2 alternate walkways were recorded from Google Maps
-satellite imagery rather than on site (8 walkways have stairs, 22 are covered);
-see the comments at the top of `data/paths.csv`.
+Data set: 31 buildings and 32 walkways (30 original walkways and 2 alternate
+walkways added by the group). The distances were measured with the Google Maps
+Measure distance tool, not on the ground. The `has_stairs` and `is_covered` values
+were recorded by the group from first-hand knowledge of the campus (8 walkways have
+stairs, 22 are covered); see the comments at the top of `data/paths.csv`.
 
 ## Requirements
 * JDK 17 or newer (records are used). No other software and no external libraries.
@@ -71,7 +71,7 @@ a row is ignored only if an existing walkway is at least as short and at least a
 so that the regression test compares against the new distances.
 * TC-14, TC-19 and TC-13 check a few distances and counts of this data set by name
 (for example 8 stair walkways, Gymnasium -> Sta. Monica 687.47 m stair-free). After a ground
-check changes the data, update those expected values together with the baseline.
+measurement changes the data, update those expected values together with the baseline.
 
 ## Development tools
 Compile with parameter names, then run from this folder:
