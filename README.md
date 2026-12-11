@@ -131,7 +131,7 @@ Other console commands: `directory` (A to Z list, Merge Sort), `find st` (names 
 * The data is static: there are no live closures, construction, crowding or time-of-day changes. Restart the app after editing the CSV files.
 * The user chooses the starting building; there is no GPS positioning.
 * The ETA assumes one average walking speed (1.30 m/s) for everyone and does not include waiting or climbing time.
-* No stair-free route leaves the Main Gate: it connects only to St. Augustine Hall, and every walkway that leads on from that hall has stairs.
+* From the Main Gate, the only stair-free route is the 39.21 m walkway to St. Augustine Hall: every walkway that leads on from that hall has stairs, so every route from the Main Gate to the other 29 buildings uses stairs.
 * It is a Java desktop application in a phone-sized window, not an installable Android or iOS app.
 * The search history is kept in memory only and is cleared when the app closes.
 * The interface was not tested with target users; the user-acceptance survey was outside the scope of the study.
